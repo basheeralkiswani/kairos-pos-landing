@@ -44,7 +44,7 @@ const COMPARE: { label: string; values: [string | boolean, string | boolean, str
   { label: "المنيو الرقمي QR والطلب الذاتي", values: [false, true, true] },
   { label: "شاشة المطبخ KDS", values: [false, true, true] },
   { label: "تطبيق المدير وحسابات «عرض فقط»", values: [false, true, true] },
-  { label: "تنبيهات تلغرام وسجل التدقيق", values: [false, true, true] },
+  { label: "تنبيهات تطبيق المدير وسجل التدقيق", values: [false, true, true] },
   { label: "إقرار ضريبة المبيعات", values: [false, true, true] },
   { label: "المساعد الذكي (Claude أو ChatGPT)", values: [false, true, true] },
   { label: "تعدد الفروع (+90 ديناراً لكل فرع إضافي)", values: [false, false, true] },
