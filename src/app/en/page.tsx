@@ -62,7 +62,7 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     q: "Is Kairos integrated with JoFotara?",
-    a: "Yes. Invoices are submitted to Jordan's national e-invoicing system (JoFotara) directly from the point of sale, and failed submissions are queued and retried rather than silently dropped.",
+    a: "Yes. Invoices are submitted to Jordan's national e-invoicing system (JoFotara) directly from the point of sale, and a failed submission never blocks the sale: the invoice is marked pending and can be re-sent with one click under the same number.",
   },
   {
     q: "What happens when the internet goes down?",

@@ -12,9 +12,9 @@ import { EnHeader, EnFooter, enWaUrl } from "@/components/EnChrome";
 import { CLIENT_COUNT, PLANS, TRIAL_DAYS } from "@/lib/constants";
 import { ORG_ID, SITE_URL } from "@/lib/org";
 
-const UPDATED = "November 2026";
+const UPDATED = "December 2026";
 const PUBLISHED_ISO = "2026-11-18";
-const UPDATED_ISO = "2026-11-20"; // new price sheet (decision of 2026-11-20)
+const UPDATED_ISO = "2026-12-07"; // JoFotara offline-submission wording corrected
 const [BASIC, BIZ, FULL] = PLANS;
 const PLAN_EN: Record<string, string> = { starter: "Basic", business: "Business", enterprise: "Complete" };
 const DEVICES_EN: Record<string, string> = { starter: "1 device", business: "up to 3 devices", enterprise: "up to 10 devices" };
@@ -53,7 +53,7 @@ const CRITERIA = [
   {
     t: "Is it integrated with JoFotara?",
     d: "Jordan's national e-invoicing system has become mandatory for businesses in phases. Ask whether invoices go to JoFotara from the till itself or through a separate program or subscription — and what happens to an invoice if the internet drops at the moment of sale.",
-    k: "Integrated directly from the till; every invoice is issued compliant. Offline invoices are stored and submitted automatically when the connection returns.",
+    k: "Integrated directly from the till; every invoice is issued compliant. Offline invoices are stored on the device and submitted with the sync when the connection returns.",
   },
   {
     t: "Does it keep selling without internet?",
@@ -126,11 +126,11 @@ const FAQ = [
   },
   {
     q: "Does my POS need to be integrated with JoFotara?",
-    a: "JoFotara, Jordan's national e-invoicing system, has become mandatory for businesses in phases, and a till that submits invoices directly saves you entering each one by hand. Make sure the integration is inside the system itself and check how it handles invoices during an internet outage. Kairos Space POS is integrated directly and submits queued invoices automatically.",
+    a: "JoFotara, Jordan's national e-invoicing system, has become mandatory for businesses in phases, and a till that submits invoices directly saves you entering each one by hand. Make sure the integration is inside the system itself and check how it handles invoices during an internet outage. Kairos Space POS is integrated directly: selling never stops during an outage, invoices are submitted with the sync once the line is back, and any invoice left pending is re-sent with one click under the same number.",
   },
   {
     q: "Is there a POS in Jordan that works without internet?",
-    a: "Yes. Kairos Space POS keeps selling, printing and tracking stock offline on every plan; invoices are stored on the device, then submitted to JoFotara and synced automatically when the connection returns.",
+    a: "Yes. Kairos Space POS keeps selling, printing and tracking stock offline on every plan; invoices are stored on the device, then synced and submitted to JoFotara when the connection returns; an invoice left pending is re-sent with one click from the order log.",
   },
   {
     q: "What is the best POS for restaurants and cafés in Jordan?",
