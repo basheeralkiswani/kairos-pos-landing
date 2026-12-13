@@ -1,4 +1,4 @@
-import Image from "next/image";
+import BrandLockup from "./BrandLockup";
 import Link from "next/link";
 
 export default function Footer() {
@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="max-w-[1240px] mx-auto px-7 relative z-1">
         <div className="flex items-start justify-between gap-8 flex-wrap">
           <div className="flex items-center gap-3">
-            <Image src="/brand/kairos-horizontal-color-light.svg" alt="Kairos" width={166} height={80} unoptimized className="h-20 w-auto" />
+            <BrandLockup markClass="h-16" wordClass="h-10" gapClass="gap-3" />
           </div>
 
           {/* كانت روابط سطر واحد بارتفاع 24px — تحت حدّ اللمس (44px) وملتصقة.

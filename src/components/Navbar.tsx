@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
+import BrandLockup from "./BrandLockup";
 import { APP_URL } from "@/lib/constants";
 
 // روابط التنقّل — مصدر واحد يغذّي سطح المكتب والموبايل معاً حتى لا تنحرف
@@ -70,17 +70,9 @@ export default function Navbar() {
           aria-label="Kairos — الصفحة الرئيسية"
           onClick={() => setOpen(false)}
         >
-          {/* لوجو 2026 الأفقي (الرمز + Kairos + كايروس) — الاسم جزء من اللوجو نفسه. */}
-          <Image
-            src="/brand/kairos-horizontal-color-light.svg"
-            alt="Kairos"
-            width={128}
-            height={62}
-            unoptimized
-            className={`transition-[height] duration-350 ease-out w-auto ${
-              scrolled ? "h-12" : "h-[62px]"
-            } max-sm:h-11`}
-            priority
+          <BrandLockup
+            markClass={`transition-[height] duration-350 ease-out ${scrolled ? "h-11" : "h-[54px]"} max-sm:h-10`}
+            wordClass={`transition-[height] duration-350 ease-out ${scrolled ? "h-7" : "h-[34px]"} max-sm:h-[26px]`}
           />
         </Link>
 

@@ -2,6 +2,7 @@
 // is Arabic and RTL; half-Arabic chrome on an English page reads as broken to visitors and
 // as mixed-language to crawlers — see the note at the top of src/app/en/page.tsx.
 import Link from "next/link";
+import BrandLockup from "./BrandLockup";
 import { APP_URL, WA_NUMBER } from "@/lib/constants";
 
 export function enWaUrl(msg = "Hello 👋 I would like to know more about Kairos POS."): string {
@@ -13,8 +14,7 @@ export function EnHeader({ arabicHref = "/" }: { arabicHref?: string }) {
     <header className="border-b border-secondary bg-surface/80 backdrop-blur-md sticky top-0 z-50">
       <div className="max-w-[1100px] mx-auto px-5 h-[72px] flex items-center justify-between gap-4">
         <Link href="/en" className="no-underline shrink-0" aria-label="Kairos — home">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/kairos-horizontal-color-light.svg" alt="Kairos" width={100} height={48} className="h-12 w-auto" />
+<BrandLockup markClass="h-11" wordClass="h-[30px]" />
         </Link>
         <nav className="flex items-center gap-1 sm:gap-4">
           <Link
