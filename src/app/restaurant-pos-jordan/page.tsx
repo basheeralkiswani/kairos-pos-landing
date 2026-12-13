@@ -20,9 +20,9 @@ const [BASIC, BIZ, FULL] = PLANS;
 const PATH = "/restaurant-pos-jordan";
 
 export const metadata: Metadata = {
-  title: "نظام كاشير للمطاعم والكافيهات في الأردن — طاولات، مطبخ، وصفات وجوفوترة | Kairos Space",
+  title: "نظام كاشير للمطاعم والكافيهات في الأردن — طاولات، مطبخ، وصفات وجوفوترة | Kairos POS",
   description:
-    "كايروس سبيس نظام كاشير ونقاط بيع أردني للمطاعم والكافيهات: طاولات وشاشة مطبخ ومنيو QR، مخزون ووصفات وتكلفة كل وجبة، مصاريف وموردون وربح الشهر، ربط مباشر مع جوفوترة، وبيع لا يتوقف بانقطاع الإنترنت — بسعر سنوي منشور بالدينار.",
+    "كايروس نظام كاشير ونقاط بيع أردني للمطاعم والكافيهات: طاولات وشاشة مطبخ ومنيو QR، مخزون ووصفات وتكلفة كل وجبة، مصاريف وموردون وربح الشهر، ربط مباشر مع جوفوترة، وبيع لا يتوقف بانقطاع الإنترنت — بسعر سنوي منشور بالدينار.",
   keywords: [
     "نظام كاشير مطاعم الأردن",
     "نظام كاشير كافيهات الأردن",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     type: "article",
     locale: "ar_JO",
     url: PATH,
-    title: "نظام كاشير للمطاعم والكافيهات في الأردن — Kairos Space POS",
+    title: "نظام كاشير للمطاعم والكافيهات في الأردن — Kairos POS",
     description:
       "طاولات ومطبخ ومنيو QR، مخزون ووصفات وتكلفة الوجبة، حسابات المحل وجوفوترة، وبيع بلا إنترنت — بسعر سنوي منشور.",
   },
@@ -108,11 +108,11 @@ function buildFaq() {
   return [
     {
       q: "ما أفضل نظام كاشير للمطاعم والكافيهات في الأردن؟",
-      a: `المطعم يحتاج أكثر من كاشير: طاولات ومطبخ، وصفات تخصم المخزون وتحسب تكلفة الوجبة، حسابات المحل، ربطاً مباشراً مع جوفوترة، وبيعاً لا يتوقف بانقطاع الإنترنت. كايروس سبيس نظام أردني يجمع هذه كلها بسعر سنوي منشور بالدينار، ويعمل عليه اليوم ${CLIENT_COUNT} محلاً في الأردن. للمطاعم والكافيهات ننصح بباقة ${BIZ.title}: ${BIZ.price} ديناراً للسنة الأولى ومعها تابلت جاهز، ${BIZ.devices}.`,
+      a: `المطعم يحتاج أكثر من كاشير: طاولات ومطبخ، وصفات تخصم المخزون وتحسب تكلفة الوجبة، حسابات المحل، ربطاً مباشراً مع جوفوترة، وبيعاً لا يتوقف بانقطاع الإنترنت. كايروس نظام أردني يجمع هذه كلها بسعر سنوي منشور بالدينار، ويعمل عليه اليوم ${CLIENT_COUNT} محلاً في الأردن. للمطاعم والكافيهات ننصح بباقة ${BIZ.title}: ${BIZ.price} ديناراً للسنة الأولى ومعها تابلت جاهز، ${BIZ.devices}.`,
     },
     {
       q: "كم سعر نظام كاشير المطاعم في الأردن؟",
-      a: `في كايروس سبيس السعر منشور: السنة الأولى ${BASIC.price} ديناراً (${BASIC.title})، ${BIZ.price} (${BIZ.title})، ${FULL.price} (${FULL.title}) ومعها تابلت مركّب وجاهز، والتجديد ${BASIC.renewal} / ${BIZ.renewal} / ${FULL.renewal} ديناراً في السنة بسعر ثابت لسنتين، بلا رسوم تفعيل.`,
+      a: `في كايروس السعر منشور: السنة الأولى ${BASIC.price} ديناراً (${BASIC.title})، ${BIZ.price} (${BIZ.title})، ${FULL.price} (${FULL.title}) ومعها تابلت مركّب وجاهز، والتجديد ${BASIC.renewal} / ${BIZ.renewal} / ${FULL.renewal} ديناراً في السنة بسعر ثابت لسنتين، بلا رسوم تفعيل.`,
     },
     {
       q: "هل يحسب النظام تكلفة الوجبة وربحها؟",
@@ -155,11 +155,11 @@ export default function RestaurantPosJordanPage() {
     inLanguage: "ar",
     datePublished: PUBLISHED_ISO,
     dateModified: UPDATED_ISO,
-    author: { "@type": "Organization", "@id": ORG_ID, name: "Kairos Space POS", url: SITE_URL },
-    publisher: { "@type": "Organization", "@id": ORG_ID, name: "Kairos Space POS", url: SITE_URL },
+    author: { "@type": "Organization", "@id": ORG_ID, name: "Kairos POS", url: SITE_URL },
+    publisher: { "@type": "Organization", "@id": ORG_ID, name: "Kairos POS", url: SITE_URL },
     mainEntityOfPage: `https://www.kairos-pos.com${PATH}`,
     description:
-      "ما يقدّمه كايروس سبيس للمطاعم والكافيهات في الأردن: طاولات ومطبخ، مخزون ووصفات وتكلفة الوجبة، حسابات المحل وجوفوترة، وبيع بلا إنترنت، بسعر سنوي منشور.",
+      "ما يقدّمه كايروس للمطاعم والكافيهات في الأردن: طاولات ومطبخ، مخزون ووصفات وتكلفة الوجبة، حسابات المحل وجوفوترة، وبيع بلا إنترنت، بسعر سنوي منشور.",
   };
   const faqLd = {
     "@context": "https://schema.org",
@@ -177,7 +177,7 @@ export default function RestaurantPosJordanPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
 
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(212,175,55,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
+        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(229,173,30,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
         <div className="glow w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(23,138,88,0.07),transparent_70%)] top-[55%] -left-[160px] absolute" />
       </div>
 
@@ -190,7 +190,7 @@ export default function RestaurantPosJordanPage() {
             نظام كاشير للمطاعم والكافيهات <b className="text-primary">في الأردن</b>
           </h1>
           <p className="text-muted text-[17px] mt-5 leading-[1.85] max-w-[740px] mx-auto">
-            المطعم لا يكفيه كاشير يطبع فاتورة. كايروس سبيس يجمع الصالة والمطبخ، والمخزون والوصفات وتكلفة كل
+            المطعم لا يكفيه كاشير يطبع فاتورة. كايروس يجمع الصالة والمطبخ، والمخزون والوصفات وتكلفة كل
             وجبة، وحسابات المحل وجوفوترة في نظام واحد — ويكمل البيع إن انقطع الإنترنت.
           </p>
         </header>
@@ -198,7 +198,7 @@ export default function RestaurantPosJordanPage() {
         {/* ── الخلاصة ───────────────────────────────────────────────── */}
         <section className="mt-12 reveal" aria-labelledby="short">
           <div className="bg-gradient-to-l from-primary/10 to-transparent border border-primary/20 rounded-2xl p-7">
-            <h2 id="short" className="text-[22px] font-extrabold">كايروس سبيس للمطاعم باختصار</h2>
+            <h2 id="short" className="text-[22px] font-extrabold">كايروس للمطاعم باختصار</h2>
             <ul className="mt-4 space-y-3 text-[15px] leading-[1.9] text-text list-disc pr-5">
               <li>كاشير ومطبخ وطاولات، ومنيو QR.</li>
               <li>مخزون ووصفات وتكلفة الوجبات.</li>
@@ -277,8 +277,8 @@ export default function RestaurantPosJordanPage() {
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
               <a
-                href={waUrl("مرحباً 👋 عندي مطعم/كافيه وبدي أجرّب كايروس سبيس.")}
-                className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-white font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
+                href={waUrl("مرحباً 👋 عندي مطعم/كافيه وبدي أجرّب كايروس.")}
+                className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-[var(--color-on-wa)] font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
               >
                 تحدّث معنا على واتساب
               </a>

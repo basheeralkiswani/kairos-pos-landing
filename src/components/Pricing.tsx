@@ -123,12 +123,12 @@ export default function Pricing() {
                 key={p.key}
                 className={`reveal ${i === 1 ? "d1" : i === 2 ? "d2" : ""} card relative flex flex-col ${
                   featured
-                    ? "price-card-featured !border-transparent bg-gradient-to-b from-[rgba(212,175,55,0.14)] to-surface shadow-[0_30px_60px_-30px_rgba(168,128,26,0.45)] max-[980px]:mt-2"
+                    ? "price-card-featured !border-transparent bg-gradient-to-b from-[rgba(229,173,30,0.14)] to-surface shadow-[0_30px_60px_-30px_rgba(138,104,16,0.45)] max-[980px]:mt-2"
                     : ""
                 }`}
               >
                 {featured && (
-                  <span className="absolute top-[-14px] right-8 bg-gradient-to-l from-[#e3c14f] to-[#c49b25] text-[#221b10] text-xs font-extrabold py-1.5 px-4 rounded-full shadow-[0_8px_20px_-6px_rgba(168,128,26,0.6)]">
+                  <span className="absolute top-[-14px] right-8 bg-gradient-to-l from-[#f3bf37] to-[#cf9612] text-[#221b10] text-xs font-extrabold py-1.5 px-4 rounded-full shadow-[0_8px_20px_-6px_rgba(138,104,16,0.6)]">
                     الأكثر طلباً
                   </span>
                 )}
@@ -137,7 +137,7 @@ export default function Pricing() {
                 <div className="text-sm text-muted mb-7 min-h-[42px] leading-[1.6]">{p.tagline}</div>
 
                 <div className="flex items-end gap-2">
-                  <span className="text-[54px] font-extrabold font-[var(--font-en)] leading-[0.95] text-text num">
+                  <span className="text-[54px] font-extrabold font-[var(--font-display)] leading-[0.95] text-text num">
                     {p.price}
                   </span>
                   <span className="text-lg font-bold text-muted mb-1">دينار</span>
@@ -156,7 +156,7 @@ export default function Pricing() {
                 <ul className="list-none flex flex-col gap-3.5 mb-8 flex-1">
                   {p.features.map((f, k) => (
                     <li key={k} className="flex items-start gap-3 text-[15px] text-text leading-[1.55]">
-                      <span className="shrink-0 w-[21px] h-[21px] rounded-full bg-[rgba(168,128,26,0.12)] text-primary flex items-center justify-center mt-0.5">
+                      <span className="shrink-0 w-[21px] h-[21px] rounded-full bg-[rgba(138,104,16,0.12)] text-primary flex items-center justify-center mt-0.5">
                         <CheckBoldIcon />
                       </span>
                       {f}

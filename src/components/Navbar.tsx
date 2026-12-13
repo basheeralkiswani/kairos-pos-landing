@@ -67,24 +67,21 @@ export default function Navbar() {
         <Link
           href="/"
           className="flex items-center gap-3 max-sm:gap-2 no-underline shrink-0 min-h-[44px]"
-          aria-label="Kairos Space — الصفحة الرئيسية"
+          aria-label="Kairos — الصفحة الرئيسية"
           onClick={() => setOpen(false)}
         >
+          {/* لوجو 2026 الأفقي (الرمز + Kairos + كايروس) — الاسم جزء من اللوجو نفسه. */}
           <Image
-            src="/images/logo.png"
-            alt=""
-            width={46}
-            height={46}
+            src="/brand/kairos-horizontal-color-light.svg"
+            alt="Kairos"
+            width={128}
+            height={62}
+            unoptimized
             className={`transition-[height] duration-350 ease-out w-auto ${
-              scrolled ? "h-10" : "h-[46px]"
-            } max-sm:h-9`}
+              scrolled ? "h-12" : "h-[62px]"
+            } max-sm:h-11`}
             priority
           />
-          {/* على الشاشات الضيقة جداً يختفي النص ويبقى الشعار — الناف بار كان
-              يترك 47px فقط من أصل 375px، وهي لا تكفي لزر قائمة بحجم 44px. */}
-          <span className="font-extrabold text-[19px] max-sm:text-[16px] tracking-[0.5px] text-text max-[380px]:hidden">
-            Kairos <b className="text-primary">Space</b>
-          </span>
         </Link>
 
         {/* روابط سطح المكتب — من xl (1280) لا lg: بسبعة روابط (أُضيف «المساعد

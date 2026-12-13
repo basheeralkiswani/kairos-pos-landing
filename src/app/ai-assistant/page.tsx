@@ -30,7 +30,7 @@ const CHATGPT_SEEN = "تشرين الثاني 2026";
 const CHATGPT_PLAN_NOTE = `إضافة موصل مخصّص في ChatGPT تتبع خطة حسابك هناك. حسب ما تنشره OpenAI (${CHATGPT_SEEN}): الربط الكامل لخطط Business و Enterprise و Edu، وخطة Pro للقراءة فقط، ومن موقع ChatGPT على المتصفّح لا من تطبيق الجوال.`;
 
 export const metadata: Metadata = {
-  title: "نظام كاشير بالذكاء الاصطناعي: اسأل محلّك بالعربي | Kairos Space",
+  title: "نظام كاشير بالذكاء الاصطناعي: اسأل محلّك بالعربي | Kairos POS",
   description:
     "مساعد ذكاء اصطناعي مربوط بنظام نقاط البيع Kairos، يعمل مع Claude و ChatGPT: اسأله عن المبيعات والأرباح والمخزون بالعربي، وصوّر فاتورة المورد ليسجّلها — ولا يكتب شيئاً قبل موافقتك.",
   keywords: [
@@ -114,7 +114,7 @@ const SETUP: { name: string; steps: string[]; note?: string }[] = [
 
 const FAQ = [
   {
-    q: "ما هو المساعد الذكي في كايروس سبيس؟",
+    q: "ما هو المساعد الذكي في كايروس؟",
     a: "هو ربط بين نظام نقاط البيع Kairos ومساعد الذكاء الاصطناعي الذي تستخدمه: Claude من شركة Anthropic أو ChatGPT من شركة OpenAI. بعد الربط تسأله بالعربي عن مبيعاتك وأرباحك ومخزونك فيجيبك من أرقام محلّك الفعلية، وتستطيع أن تطلب منه تسجيل فواتير الموردين والمصاريف وتعديل الأسعار — بعد موافقتك على كل تغيير.",
   },
   {
@@ -164,7 +164,7 @@ export default function AiAssistantPage() {
       />
 
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(212,175,55,0.18),transparent_70%)] -top-[180px] -right-[120px] absolute" />
+        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(229,173,30,0.18),transparent_70%)] -top-[180px] -right-[120px] absolute" />
         <div className="glow w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(23,138,88,0.08),transparent_70%)] top-[55%] -left-[160px] absolute" />
       </div>
 
@@ -174,7 +174,7 @@ export default function AiAssistantPage() {
         <header className="grid grid-cols-[1fr_1fr] gap-12 items-center max-lg:grid-cols-1">
           <div className="reveal">
             <div className="text-primary text-[13px] font-bold tracking-wide">
-              مساعد ذكاء اصطناعي في كايروس سبيس
+              مساعد ذكاء اصطناعي في كايروس
             </div>
             <h1 className="text-[clamp(30px,5vw,50px)] font-black leading-[1.25] mt-2">
               نظام كاشير <b className="text-primary">بالذكاء الاصطناعي</b>: اسأل محلّك بالعربي
@@ -192,7 +192,7 @@ export default function AiAssistantPage() {
               </Link>
               <a
                 href={waUrl(CTA_MSG)}
-                className="hit-44 inline-flex items-center gap-2 text-[15px] font-bold text-wa no-underline hover:underline"
+                className="hit-44 inline-flex items-center gap-2 text-[15px] font-bold text-wa-ink no-underline hover:underline"
               >
                 اطلب عرضاً على واتساب
               </a>
@@ -339,7 +339,7 @@ export default function AiAssistantPage() {
                   </p>
                 </div>
               </div>
-              <div className="bg-surface border border-[rgba(168,128,26,0.35)] rounded-2xl px-6 py-5 mt-4">
+              <div className="bg-surface border border-[rgba(138,104,16,0.35)] rounded-2xl px-6 py-5 mt-4">
                 <h3 className="font-bold text-[16px] text-text">ما لا يفعله أبداً</h3>
                 <ul className="mt-3 grid sm:grid-cols-2 gap-x-6 gap-y-2 text-[14px] text-muted">
                   {NEVER.map((n) => (
@@ -422,7 +422,7 @@ export default function AiAssistantPage() {
               <div className="mt-5 flex flex-wrap gap-3">
                 <a
                   href={waUrl(CTA_MSG)}
-                  className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-white font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
+                  className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-[var(--color-on-wa)] font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
                 >
                   تحدّث معنا على واتساب
                 </a>
@@ -446,7 +446,7 @@ export default function AiAssistantPage() {
                 </li>
                 <li>
                   <Link href="/foodics-alternative" className="text-primary font-bold no-underline hover:underline">
-                    كايروس سبيس بديلاً لفودكس ←
+                    كايروس بديلاً لفودكس ←
                   </Link>
                 </li>
               </ul>

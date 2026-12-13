@@ -1,6 +1,6 @@
 "use client";
 
-/* Kairos Space POS — الفيلم الترويجي، النسخة الدافئة.
+/* Kairos POS — الفيلم الترويجي، النسخة الدافئة.
    منقول من مشروع Claude Design «Kairos Promo Video Warm» (promo-warm.jsx +
    محرّك animations-v3.jsx). الشاشات هي إعادة البناء الحقيقية في Screens.tsx.
 
@@ -347,7 +347,8 @@ function Logo({ size = 300, scale = 1 }: { size?: number; scale?: number }) {
       }}
     >
       <Image
-        src="/images/logo.png"
+        src="/brand/kairos-stacked-color-light.svg"
+        unoptimized
         alt=""
         width={Math.round(size * 0.7)}
         height={Math.round(size * 0.7)}
@@ -452,10 +453,7 @@ export default function PromoFilm({ T, showEnglish = true }: { T: number; showEn
           />
           <div style={{ position: "absolute", right: 150, top: 240, display: "flex", flexDirection: "column", alignItems: "flex-start" }}>
             <div style={{ display: "flex", flexDirection: "row-reverse", alignItems: "center", gap: 22, marginBottom: 48 }}>
-              <Logo size={96} />
-              <div style={{ fontFamily: EN, fontWeight: 800, direction: "ltr", fontSize: 34, color: INK, letterSpacing: "0.01em" }}>
-                Kairos <span style={{ color: TERRA }}>Space</span>
-              </div>
+              <Logo size={120} />
             </div>
             <div style={{ fontFamily: AR, fontWeight: 700, fontSize: 112, color: INK, lineHeight: 1.14 }}>إدارة مطعمك؟</div>
             <div
@@ -698,7 +696,7 @@ export default function PromoFilm({ T, showEnglish = true }: { T: number; showEn
                 letterSpacing: "0.02em",
               }}
             >
-              Kairos Space POS
+              Kairos POS
             </div>
           </div>
           <Logo size={320} scale={0.94 + eIn * 0.06} />

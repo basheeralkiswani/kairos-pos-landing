@@ -20,9 +20,9 @@ const PLAN_EN: Record<string, string> = { starter: "Basic", business: "Business"
 const DEVICES_EN: Record<string, string> = { starter: "1 device", business: "up to 3 devices", enterprise: "up to 10 devices" };
 
 export const metadata: Metadata = {
-  title: "Best POS System in Jordan (2026) — How to Choose a Cashier System | Kairos Space POS",
+  title: "Best POS System in Jordan (2026) — How to Choose a Cashier System | Kairos POS",
   description:
-    "A practical 2026 guide to choosing a point-of-sale system in Jordan: JoFotara e-invoicing, selling without internet, the real yearly cost in JOD, hardware, and what restaurants, cafés and supermarkets need — and how Kairos Space POS answers each question.",
+    "A practical 2026 guide to choosing a point-of-sale system in Jordan: JoFotara e-invoicing, selling without internet, the real yearly cost in JOD, hardware, and what restaurants, cafés and supermarkets need — and how Kairos POS answers each question.",
   keywords: [
     "best POS system Jordan",
     "POS system Jordan",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     alternateLocale: "ar_JO",
     url: `${SITE_URL}/en/best-pos-jordan`,
-    siteName: "Kairos Space POS",
+    siteName: "Kairos POS",
     title: "Best POS System in Jordan (2026) — How to Choose",
     description:
       "Six questions that decide your POS in Jordan: JoFotara, offline selling, yearly cost in JOD, hardware, business type and support.",
@@ -118,27 +118,27 @@ const ASK_VENDOR = [
 const FAQ = [
   {
     q: "What is the best POS system in Jordan?",
-    a: `The best one is the one that fits your business and budget — on three non-negotiable conditions: direct JoFotara integration, selling that doesn't stop when the internet drops, and a clear yearly cost in JOD. Kairos Space POS is a Jordanian point-of-sale system built on those three for restaurants, cafés, supermarkets and shops: from ${BASIC.price} JOD for the first year with a ready tablet, and used today by ${CLIENT_COUNT} businesses in Jordan.`,
+    a: `The best one is the one that fits your business and budget — on three non-negotiable conditions: direct JoFotara integration, selling that doesn't stop when the internet drops, and a clear yearly cost in JOD. Kairos POS is a Jordanian point-of-sale system built on those three for restaurants, cafés, supermarkets and shops: from ${BASIC.price} JOD for the first year with a ready tablet, and used today by ${CLIENT_COUNT} businesses in Jordan.`,
   },
   {
     q: "How much does a POS system cost in Jordan?",
-    a: `It varies widely: free or very cheap apps for tiny shops, monthly subscriptions that grow with devices and branches, and systems that only give a price on quote. Always calculate the full yearly cost with add-ons. Kairos Space POS publishes its price: ${BASIC.price} JOD (Basic), ${BIZ.price} JOD (Business), ${FULL.price} JOD (Complete) for the first year with a tablet, then renewal from ${BASIC.renewal} JOD a year, fixed for two years, with no setup fee.`,
+    a: `It varies widely: free or very cheap apps for tiny shops, monthly subscriptions that grow with devices and branches, and systems that only give a price on quote. Always calculate the full yearly cost with add-ons. Kairos POS publishes its price: ${BASIC.price} JOD (Basic), ${BIZ.price} JOD (Business), ${FULL.price} JOD (Complete) for the first year with a tablet, then renewal from ${BASIC.renewal} JOD a year, fixed for two years, with no setup fee.`,
   },
   {
     q: "Does my POS need to be integrated with JoFotara?",
-    a: "JoFotara, Jordan's national e-invoicing system, has become mandatory for businesses in phases, and a till that submits invoices directly saves you entering each one by hand. Make sure the integration is inside the system itself and check how it handles invoices during an internet outage. Kairos Space POS is integrated directly: selling never stops during an outage, invoices are submitted with the sync once the line is back, and any invoice left pending is re-sent with one click under the same number.",
+    a: "JoFotara, Jordan's national e-invoicing system, has become mandatory for businesses in phases, and a till that submits invoices directly saves you entering each one by hand. Make sure the integration is inside the system itself and check how it handles invoices during an internet outage. Kairos POS is integrated directly: selling never stops during an outage, invoices are submitted with the sync once the line is back, and any invoice left pending is re-sent with one click under the same number.",
   },
   {
     q: "Is there a POS in Jordan that works without internet?",
-    a: "Yes. Kairos Space POS keeps selling, printing and tracking stock offline on every plan; invoices are stored on the device, then synced and submitted to JoFotara when the connection returns; an invoice left pending is re-sent with one click from the order log.",
+    a: "Yes. Kairos POS keeps selling, printing and tracking stock offline on every plan; invoices are stored on the device, then synced and submitted to JoFotara when the connection returns; an invoice left pending is re-sent with one click from the order log.",
   },
   {
     q: "What is the best POS for restaurants and cafés in Jordan?",
-    a: `Look for table management, a kitchen display (KDS), a QR menu with self-ordering, recipes that deduct stock automatically, and JoFotara. In Kairos Space POS all of that is in the Business plan (${BIZ.price} JOD a year, up to 3 devices), together with the owner app on your phone.`,
+    a: `Look for table management, a kitchen display (KDS), a QR menu with self-ordering, recipes that deduct stock automatically, and JoFotara. In Kairos POS all of that is in the Business plan (${BIZ.price} JOD a year, up to 3 devices), together with the owner app on your phone.`,
   },
   {
     q: "What is the best POS for supermarkets in Jordan?",
-    a: "A supermarket needs fast barcode lookup, weighed items, importing thousands of products from Excel, a tax rate per product and accurate stock — and a till that never stops when the internet does, because the queue won't wait. Kairos Space POS supports all of it.",
+    a: "A supermarket needs fast barcode lookup, weighed items, importing thousands of products from Excel, a tax rate per product and accurate stock — and a till that never stops when the internet does, because the queue won't wait. Kairos POS supports all of it.",
   },
   {
     q: "Can I try it before paying?",
@@ -154,8 +154,8 @@ export default function BestPosJordanEnPage() {
     inLanguage: "en",
     datePublished: PUBLISHED_ISO,
     dateModified: UPDATED_ISO,
-    author: { "@type": "Organization", "@id": ORG_ID, name: "Kairos Space POS", url: SITE_URL },
-    publisher: { "@type": "Organization", "@id": ORG_ID, name: "Kairos Space POS", url: SITE_URL },
+    author: { "@type": "Organization", "@id": ORG_ID, name: "Kairos POS", url: SITE_URL },
+    publisher: { "@type": "Organization", "@id": ORG_ID, name: "Kairos POS", url: SITE_URL },
     mainEntityOfPage: `${SITE_URL}/en/best-pos-jordan`,
     description:
       "A guide to choosing a point-of-sale system in Jordan: JoFotara e-invoicing, offline selling, yearly cost in JOD, hardware and business type.",
@@ -187,7 +187,7 @@ export default function BestPosJordanEnPage() {
             and what to ask any vendor before you sign.
           </p>
           <p className="text-[13px] text-muted leading-[1.8] mt-5 bg-surface border border-secondary rounded-xl px-4 py-3">
-            In fairness: this guide is written by the team behind <strong className="text-text">Kairos Space POS</strong>,
+            In fairness: this guide is written by the team behind <strong className="text-text">Kairos POS</strong>,
             a Jordanian point-of-sale system used today by <span className="num">{CLIENT_COUNT}</span> businesses. We
             answer each question with what our system does today, and say plainly when it isn’t the right fit.
           </p>
@@ -204,7 +204,7 @@ export default function BestPosJordanEnPage() {
               </li>
               <li>
                 <strong>For a Jordanian restaurant, café, supermarket or shop</strong> that wants all three at a clear yearly
-                cost: <strong className="text-primary">Kairos Space POS</strong> — from {BASIC.price} JOD for the first year with a tablet,
+                cost: <strong className="text-primary">Kairos POS</strong> — from {BASIC.price} JOD for the first year with a tablet,
                 with a {TRIAL_DAYS}-day free trial.
               </li>
               <li>
@@ -226,7 +226,7 @@ export default function BestPosJordanEnPage() {
                 </h3>
                 <p className="text-muted text-[14px] mt-2 leading-[1.8]">{c.d}</p>
                 <p className="text-[14px] mt-3 pt-3 border-t border-secondary leading-[1.75] text-text">
-                  <strong className="text-primary">In Kairos Space POS: </strong>
+                  <strong className="text-primary">In Kairos POS: </strong>
                   {c.k}
                 </p>
               </div>
@@ -258,7 +258,7 @@ export default function BestPosJordanEnPage() {
               </div>
             ))}
             <div className="bg-surface border border-primary/40 rounded-2xl px-6 py-5">
-              <h3 className="font-bold text-[17px] text-primary">An all-in-one Jordanian system with a ready tablet — Kairos Space POS</h3>
+              <h3 className="font-bold text-[17px] text-primary">An all-in-one Jordanian system with a ready tablet — Kairos POS</h3>
               <p className="text-muted text-[14px] mt-2 leading-[1.8]">
                 Cashier, inventory, purchasing, reports and JoFotara in one system that sells offline on Windows or
                 Android, with an owner dashboard in any browser and an owner app on your phone. Business and Complete
@@ -293,7 +293,7 @@ export default function BestPosJordanEnPage() {
 
         {/* ── when Kairos isn't the right fit ───────────────────────────── */}
         <section className="mt-12" aria-labelledby="not-for-you">
-          <h2 id="not-for-you" className="text-[26px] font-extrabold">When Kairos Space POS isn’t your best choice</h2>
+          <h2 id="not-for-you" className="text-[26px] font-extrabold">When Kairos POS isn’t your best choice</h2>
           <ul className="mt-5 space-y-3 text-[15px] leading-[1.85] text-muted list-disc pl-5">
             <li>If you want to pay month to month: our subscription is yearly only.</li>
             <li>
@@ -350,7 +350,7 @@ export default function BestPosJordanEnPage() {
               </a>
             </div>
             <p className="text-white/60 text-[14px] mt-6">
-              <Link href="/en" className="text-white/80 hover:text-white">More about Kairos Space POS →</Link>
+              <Link href="/en" className="text-white/80 hover:text-white">More about Kairos POS →</Link>
             </p>
           </div>
         </section>

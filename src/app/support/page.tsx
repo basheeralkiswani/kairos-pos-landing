@@ -7,9 +7,9 @@ import RevealObserver from "@/components/RevealObserver";
 import { SUPPORT_HOURS, WA_MESSAGES, WA_NUMBER, waUrl } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "الدعم الفني | Kairos Space POS",
+  title: "الدعم الفني | Kairos POS",
   description:
-    "دعم فني لنظام Kairos Space POS — واتساب مباشر، حلول لأكثر المشاكل شيوعاً (الطابعة، المزامنة، التفعيل)، ودليل استخدام كامل بالعربية.",
+    "دعم فني لنظام Kairos POS — واتساب مباشر، حلول لأكثر المشاكل شيوعاً (الطابعة، المزامنة، التفعيل)، ودليل استخدام كامل بالعربية.",
   alternates: { canonical: "/support" },
 };
 
@@ -53,7 +53,7 @@ export default function SupportPage() {
   return (
     <>
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(212,175,55,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
+        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(229,173,30,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
         <div className="glow w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(52,211,153,0.07),transparent_70%)] top-[55%] -left-[160px] absolute" />
       </div>
 
@@ -138,7 +138,7 @@ export default function SupportPage() {
             </p>
             <a
               href={waUrl(WA_MESSAGES.support)}
-              className="inline-block mt-6 bg-gradient-to-l from-[#e3c14f] to-[#c49b25] text-[#221b10] py-3.5 px-7 rounded-xl font-bold text-[15px] no-underline transition-all duration-250 hover:brightness-105 hover:-translate-y-0.5"
+              className="inline-block mt-6 bg-gradient-to-l from-[#f3bf37] to-[#cf9612] text-[#221b10] py-3.5 px-7 rounded-xl font-bold text-[15px] no-underline transition-all duration-250 hover:brightness-105 hover:-translate-y-0.5"
             >
               راسلنا على واتساب
             </a>

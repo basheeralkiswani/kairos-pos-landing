@@ -35,7 +35,7 @@ export default function HomeSignup() {
         <p className="text-center text-sm text-muted mt-7 reveal">
           تفضّل تحكي مع حدا؟{" "}
           <a
-            className="hit-44 inline-flex items-center gap-1.5 font-bold text-wa no-underline hover:underline align-middle"
+            className="hit-44 inline-flex items-center gap-1.5 font-bold text-wa-ink no-underline hover:underline align-middle"
             href={goUrl("hero")}
             target="_blank"
             rel="noopener"

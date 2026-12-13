@@ -28,12 +28,12 @@ export const AI_POINTS = [
 export function AiChatDemo() {
   return (
     <figure
-      className="ai-chat reveal d2 relative bg-surface text-text rounded-[24px] border border-[rgba(212,175,55,0.45)] shadow-[0_40px_80px_-30px_rgba(0,0,0,0.6)] overflow-hidden"
+      className="ai-chat reveal d2 relative bg-surface text-text rounded-[24px] border border-[rgba(229,173,30,0.45)] shadow-[0_40px_80px_-30px_rgba(0,0,0,0.6)] overflow-hidden"
       aria-label="مثال محادثة مع مساعد Kairos الذكي"
     >
       {/* شريط العنوان */}
       <div className="flex items-center gap-3 px-5 py-3.5 border-b border-secondary bg-surface-2/60">
-        <span className="w-9 h-9 rounded-[11px] bg-gradient-to-br from-[#e3c14f] to-[#a8801a] text-[#221b10] flex items-center justify-center">
+        <span className="w-9 h-9 rounded-[11px] bg-gradient-to-br from-[#f3bf37] to-[#a8801a] text-[#221b10] flex items-center justify-center">
           <SparkleIcon className="w-[18px] h-[18px]" />
         </span>
         <div className="leading-tight">
@@ -72,7 +72,7 @@ export function AiChatDemo() {
 
         {/* سؤال 2 — صورة فاتورة */}
         <div className="ai-msg self-end max-w-[85%] bg-[#f1e4c2] rounded-[18px] rounded-bl-[6px] px-4 py-2.5">
-          <div className="inline-flex items-center gap-2 bg-surface/70 border border-[rgba(168,128,26,0.3)] rounded-[10px] px-2.5 py-1.5 text-[13px] font-bold mb-1.5">
+          <div className="inline-flex items-center gap-2 bg-surface/70 border border-[rgba(138,104,16,0.3)] rounded-[10px] px-2.5 py-1.5 text-[13px] font-bold mb-1.5">
             <svg viewBox="0 0 24 24" className="w-4 h-4 text-primary" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
               <rect x="3" y="3" width="18" height="18" rx="3" />
               <circle cx="9" cy="9" r="2" />
@@ -84,7 +84,7 @@ export function AiChatDemo() {
         </div>
 
         {/* جواب 2 — اقتراح ينتظر التأكيد */}
-        <div className="ai-msg self-start max-w-[92%] bg-surface border border-[rgba(168,128,26,0.4)] rounded-[18px] rounded-br-[6px] px-4 py-3">
+        <div className="ai-msg self-start max-w-[92%] bg-surface border border-[rgba(138,104,16,0.4)] rounded-[18px] rounded-br-[6px] px-4 py-3">
           <div className="text-[14px] text-muted">طابقت الأصناف مع موادك. هذا ما سأسجّله:</div>
           <ul className="mt-2 text-[14px] divide-y divide-secondary">
             <li className="flex justify-between gap-3 py-1.5"><span>حليب كامل الدسم × 24</span><span className="num font-bold">21.60</span></li>
@@ -125,10 +125,10 @@ export default function AiAssistant() {
   return (
     <section className="section scroll-mt-[104px]" id="ai" aria-labelledby="aiHeading">
       <div className="shell">
-        <div className="on-dark ai-band relative overflow-hidden bg-gradient-to-br from-dark to-dark-2 border border-[rgba(212,175,55,0.35)] rounded-[32px] px-[clamp(22px,5vw,64px)] py-[clamp(48px,6vw,80px)] shadow-[0_40px_80px_-40px_rgba(34,27,16,0.7)]">
+        <div className="on-dark ai-band relative overflow-hidden bg-gradient-to-br from-dark to-dark-2 border border-[rgba(229,173,30,0.35)] rounded-[32px] px-[clamp(22px,5vw,64px)] py-[clamp(48px,6vw,80px)] shadow-[0_40px_80px_-40px_rgba(34,27,16,0.7)]">
           <div className="relative grid grid-cols-[1fr_1.05fr] gap-[clamp(36px,5vw,72px)] items-center max-lg:grid-cols-1">
             <div className="reveal">
-              <span className="inline-flex items-center gap-2 py-1.5 px-3.5 rounded-full border border-[rgba(227,193,79,0.45)] text-[#e3c14f] text-[13px] font-bold">
+              <span className="inline-flex items-center gap-2 py-1.5 px-3.5 rounded-full border border-[rgba(243,191,55,0.45)] text-[#f3bf37] text-[13px] font-bold">
                 <SparkleIcon className="w-4 h-4" />
                 جديد · صار يعمل مع ChatGPT أيضاً
               </span>
@@ -139,7 +139,7 @@ export default function AiAssistant() {
               >
                 اسأل محلّك بالعربي…
                 <br />
-                <span className="bg-gradient-to-l from-[#e3c14f] via-[#f3dc8a] to-[#c49b25] bg-clip-text text-transparent">
+                <span className="bg-gradient-to-l from-[#f3bf37] via-[#f3dc8a] to-[#cf9612] bg-clip-text text-transparent">
                   ويجاوبك بالأرقام.
                 </span>
               </h2>
@@ -157,7 +157,7 @@ export default function AiAssistant() {
                   <span
                     key={c}
                     dir="ltr"
-                    className="inline-flex items-center rounded-full border border-[rgba(227,193,79,0.35)] bg-[rgba(247,242,231,0.07)] px-3 py-1 font-bold text-[#f7f2e7]"
+                    className="inline-flex items-center rounded-full border border-[rgba(243,191,55,0.35)] bg-[rgba(247,242,231,0.07)] px-3 py-1 font-bold text-[#f7f2e7]"
                   >
                     {c}
                   </span>
@@ -181,7 +181,7 @@ export default function AiAssistant() {
                   <ArrowIcon className="w-[18px] h-[18px] rotate-180" />
                 </Link>
                 <span className="text-[14px] text-[#a89d85]">
-                  ضمن باقتَي <b className="text-[#e3c14f]">البزنس</b> و<b className="text-[#e3c14f]">الشاملة</b>
+                  ضمن باقتَي <b className="text-[#f3bf37]">البزنس</b> و<b className="text-[#f3bf37]">الشاملة</b>
                 </span>
               </div>
             </div>

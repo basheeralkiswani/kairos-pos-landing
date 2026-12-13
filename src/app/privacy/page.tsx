@@ -54,7 +54,7 @@ const NOT_DONE = [
 ];
 
 export const metadata: Metadata = {
-  title: "سياسة الخصوصية | Kairos Space POS",
+  title: "سياسة الخصوصية | Kairos POS",
   description:
     "ما الذي يجمعه Kairos POS (لوحة التحكم وتطبيق الكاشير) ولماذا، وأين يُحفظ، ومع من يُشارَك، وكيف تطلب حذف حسابك وبياناتك.",
   alternates: { canonical: "/privacy" },
@@ -68,7 +68,7 @@ export default function PrivacyPage() {
   return (
     <>
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(212,175,55,0.14),transparent_70%)] -top-[180px] -right-[120px] absolute" />
+        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(229,173,30,0.14),transparent_70%)] -top-[180px] -right-[120px] absolute" />
       </div>
 
       <Navbar />
@@ -80,7 +80,7 @@ export default function PrivacyPage() {
             سياسة <b className="text-primary">الخصوصية</b>
           </h1>
           <p className="text-muted text-[17px] mt-5 leading-[1.85] max-w-[700px] mx-auto">
-            Kairos Space POS نظام نقاط بيع للمحلات التجارية المشتركة في الخدمة، ويشمل لوحة التحكم على
+            Kairos POS نظام نقاط بيع للمحلات التجارية المشتركة في الخدمة، ويشمل لوحة التحكم على
             الويب وتطبيقات الكاشير على ويندوز وأندرويد. توضّح هذه الصفحة ما نجمعه ولماذا، وأين يُحفظ،
             وكيف تحذفه.
           </p>
@@ -162,7 +162,7 @@ export default function PrivacyPage() {
             <div className="mt-5 flex flex-wrap gap-3">
               <a
                 href={waUrl(DELETE_MSG)}
-                className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-white font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
+                className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-[var(--color-on-wa)] font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
               >
                 اطلب الحذف على واتساب
               </a>
@@ -202,7 +202,7 @@ export default function PrivacyPage() {
             <h2 className="text-[20px] font-extrabold">Privacy Policy — English summary</h2>
             <div className="text-muted text-[14.5px] mt-4 leading-[1.8] space-y-3">
               <p>
-                Kairos Space POS is a point-of-sale service for subscribing businesses (web dashboard plus
+                Kairos POS is a point-of-sale service for subscribing businesses (web dashboard plus
                 Windows and Android cashier apps). We collect: the owner&apos;s account email and business
                 details; the business&apos;s own operational data (products, stock, sales, payments,
                 shifts); staff names and hashed PINs; customer records the business enters itself (name,

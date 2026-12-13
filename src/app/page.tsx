@@ -24,9 +24,9 @@ export default function Home() {
     <>
       {/* توهجات ذهبية شفافة على العاجي */}
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(212,175,55,0.22),transparent_70%)] -top-[180px] -right-[120px] absolute" />
+        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(229,173,30,0.22),transparent_70%)] -top-[180px] -right-[120px] absolute" />
         <div className="glow w-[520px] h-[520px] bg-[radial-gradient(circle,rgba(23,138,88,0.08),transparent_70%)] top-[42%] -left-[160px] absolute" />
-        <div className="glow w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(212,175,55,0.14),transparent_70%)] -bottom-[120px] left-[30%] absolute" />
+        <div className="glow w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(229,173,30,0.14),transparent_70%)] -bottom-[120px] left-[30%] absolute" />
       </div>
 
       {/* رابط التخطّي — أول ما يصله مستخدم الكيبورد، ويظل مخفياً حتى يُركَّز عليه */}
@@ -48,7 +48,7 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "SoftwareApplication",
             "@id": `${SITE_URL}/#software`,
-            name: "Kairos Space POS",
+            name: "Kairos POS",
             applicationCategory: "BusinessApplication",
             operatingSystem: "Windows, Android, Web",
             url: SITE_URL,

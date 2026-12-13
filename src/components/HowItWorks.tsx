@@ -25,10 +25,10 @@ export default function HowItWorks() {
               key={s.n}
               className={`reveal ${s.delay} card relative`}
             >
-              <span className="num absolute top-5 left-5 text-[42px] font-extrabold text-[rgba(168,128,26,0.16)] leading-none select-none" aria-hidden="true">
+              <span className="num absolute top-5 left-5 text-[42px] font-extrabold text-[rgba(138,104,16,0.16)] leading-none select-none" aria-hidden="true">
                 {s.n}
               </span>
-              <div className="w-[52px] h-[52px] rounded-[14px] bg-[rgba(168,128,26,0.1)] border border-[rgba(168,128,26,0.22)] flex items-center justify-center text-primary mb-4">
+              <div className="w-[52px] h-[52px] rounded-[14px] bg-[rgba(138,104,16,0.1)] border border-[rgba(138,104,16,0.22)] flex items-center justify-center text-primary mb-4">
                 {s.icon}
               </div>
               <h3 className="text-lg font-extrabold mb-2.5">{s.t}</h3>

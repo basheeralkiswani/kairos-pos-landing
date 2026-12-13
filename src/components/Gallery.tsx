@@ -136,7 +136,7 @@ export default function Gallery() {
               onClick={() => handleTabClick(s.key)}
               className={`inline-flex items-center gap-[9px] min-h-[44px] py-[11px] px-[18px] rounded-full border text-[15px] font-semibold cursor-pointer transition-all duration-220 ${
                 active === s.key
-                  ? "bg-gradient-to-l from-[#e3c14f] to-[#c49b25] text-[#221b10] border-transparent font-bold shadow-[0_8px_22px_-8px_rgba(133,101,18,0.55)]"
+                  ? "bg-gradient-to-l from-[#f3bf37] to-[#cf9612] text-[#221b10] border-transparent font-bold shadow-[0_8px_22px_-8px_rgba(133,101,18,0.55)]"
                   : "bg-surface border-secondary text-muted hover:text-text hover:border-[rgba(133,101,18,0.4)]"
               }`}
             >

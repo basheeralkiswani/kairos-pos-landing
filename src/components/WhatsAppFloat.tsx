@@ -33,10 +33,10 @@ export default function WhatsAppFloat() {
       <span className="bg-white text-[#0a0a0c] font-bold text-[14px] py-[11px] px-[17px] rounded-full whitespace-nowrap shadow-[0_8px_24px_-6px_rgba(0,0,0,0.4)] transition-all duration-350 order-first overflow-hidden max-w-0 opacity-0 -mr-2 pr-6 group-hover:max-w-[240px] group-hover:opacity-100 group-hover:-mr-6 group-hover:pr-[30px] group-focus-visible:max-w-[240px] group-focus-visible:opacity-100 group-focus-visible:-mr-6 group-focus-visible:pr-[30px]">
         تواصل معنا على واتساب
       </span>
-      <span className="w-14 h-14 rounded-full bg-[#1faa55] flex items-center justify-center shrink-0 shadow-[0_10px_30px_-8px_rgba(31,170,85,0.5)] relative group-hover:scale-108 transition-transform duration-250">
-        <WhatsAppIcon className="w-[30px] h-[30px] text-white" />
+      <span className="w-14 h-14 rounded-full bg-[var(--color-wa)] flex items-center justify-center shrink-0 shadow-[0_10px_30px_-8px_rgba(37,211,102,0.45)] relative group-hover:scale-108 transition-transform duration-250">
+        <WhatsAppIcon className="w-[30px] h-[30px] text-[var(--color-on-wa)]" />
         {!reduced && (
-          <span className="absolute inset-0 rounded-full bg-[#1faa55] -z-1 animate-[wa-ring_2s_cubic-bezier(0.215,0.61,0.355,1)_infinite]" />
+          <span className="absolute inset-0 rounded-full bg-[var(--color-wa)] -z-1 animate-[wa-ring_2s_cubic-bezier(0.215,0.61,0.355,1)_infinite]" />
         )}
       </span>
     </a>

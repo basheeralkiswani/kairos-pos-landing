@@ -14,7 +14,7 @@ export default function PlanWaLink({ planKey, href }: { planKey: PlanKey; href: 
   return (
     <a
       id={`${planKey}Wa`}
-      className="inline-flex items-center justify-center gap-2 mt-3.5 min-h-[44px] text-[15px] font-bold text-wa no-underline hover:underline"
+      className="inline-flex items-center justify-center gap-2 mt-3.5 min-h-[44px] text-[15px] font-bold text-wa-ink no-underline hover:underline"
       href={href}
       target="_blank"
       rel="noopener"

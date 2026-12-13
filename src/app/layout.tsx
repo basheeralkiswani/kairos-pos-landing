@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
-import { Alexandria, Manrope } from "next/font/google";
+import { Cairo, IBM_Plex_Sans_Arabic } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@/components/Analytics";
 
-// Alexandria: عربي هندسي حديث بثقل كامل حتى 900 — شخصية «فاخر واضح» بدل
-// الحياد العام. Manrope للأرقام واللاتيني (tnum مفعّلة في .num).
-const alexandria = Alexandria({
+// هوية كايروس 2026 (موحّدة مع الإعلانات): Cairo للعناوين والأرقام الكبيرة،
+// IBM Plex Sans Arabic للنص بالعربي واللاتيني (tnum مفعّلة في .num).
+const plex = IBM_Plex_Sans_Arabic({
   subsets: ["arabic", "latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-ar",
   display: "swap",
 });
 
-const manrope = Manrope({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-en",
+const cairo = Cairo({
+  subsets: ["arabic", "latin"],
+  weight: ["600", "700", "800", "900"],
+  variable: "--font-display",
   display: "swap",
 });
 
@@ -31,7 +31,7 @@ const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID ?? "GTM-MT2ZF278";
 const ADS_ID = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID ?? "AW-18251871697";
 
 export const metadata: Metadata = {
-  title: "نظام نقاط البيع للمطاعم والمقاهي في الأردن | Kairos Space POS",
+  title: "نظام نقاط البيع للمطاعم والمقاهي في الأردن | Kairos POS",
   description:
     "نظام نقاط بيع متكامل للمطاعم والمقاهي والمتاجر في الأردن — متكامل مع نظام الفوترة الوطني (JoFotara). كاشير سريع، إدارة مخزون، تقارير لحظية، ودعم فني كامل.",
   keywords: [
@@ -48,11 +48,11 @@ export const metadata: Metadata = {
     "فاتورة إلكترونية الأردن",
     "JoFotara",
     "نظام كاشير بالذكاء الاصطناعي",
-    "Kairos Space",
+    "Kairos",
   ],
-  authors: [{ name: "Kairos Space" }],
-  creator: "Kairos Space",
-  publisher: "Kairos Space",
+  authors: [{ name: "Kairos" }],
+  creator: "Kairos",
+  publisher: "Kairos",
   metadataBase: new URL(siteUrl),
   alternates: {
     canonical: "/",
@@ -70,8 +70,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "ar_JO",
     url: siteUrl,
-    siteName: "Kairos Space POS",
-    title: "نظام نقاط البيع للمطاعم والمقاهي في الأردن | Kairos Space POS",
+    siteName: "Kairos POS",
+    title: "نظام نقاط البيع للمطاعم والمقاهي في الأردن | Kairos POS",
     description:
       "نظام نقاط بيع متكامل للمطاعم والمقاهي والمتاجر في الأردن. كاشير سريع، إدارة مخزون، تقارير لحظية، ودعم فني كامل.",
     images: [
@@ -79,13 +79,13 @@ export const metadata: Metadata = {
         url: "/images/shots/cashier.png",
         width: 1917,
         height: 867,
-        alt: "Kairos Space POS - شاشة الكاشير",
+        alt: "Kairos POS - شاشة الكاشير",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "نظام نقاط البيع للمطاعم والمقاهي في الأردن | Kairos Space POS",
+    title: "نظام نقاط البيع للمطاعم والمقاهي في الأردن | Kairos POS",
     description:
       "نظام نقاط بيع متكامل للمطاعم والمقاهي والمتاجر في الأردن. كاشير سريع، إدارة مخزون، تقارير لحظية، ودعم فني كامل.",
     images: ["/images/shots/cashier.png"],
@@ -109,7 +109,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ar" dir="rtl" className={`${alexandria.variable} ${manrope.variable}`}>
+    <html lang="ar" dir="rtl" className={`${plex.variable} ${cairo.variable}`}>
       <head>
         {/* Google Tag Manager */}
         {GTM_ID && (

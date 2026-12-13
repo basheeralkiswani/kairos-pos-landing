@@ -12,7 +12,7 @@ import { TRIAL_DAYS, WA_MESSAGES, waUrl } from "@/lib/constants";
 // لا نَعِد بعتاد بسعر معيّن — نرشّح المتوافق فقط.
 
 export const metadata: Metadata = {
-  title: "التجهيز والتدريب — ماذا يحدث في اليوم الأول | Kairos Space POS",
+  title: "التجهيز والتدريب — ماذا يحدث في اليوم الأول | Kairos POS",
   description:
     "من أول رسالة إلى أول فاتورة في يوم واحد: تركيب عن بُعد على جهازك، استيراد منتجاتك من إكسل، ضبط الطابعة وجوفوترة، وتدريب فريقك — مشمول مع كل باقة بلا مقابل.",
   alternates: { canonical: "/onboarding" },
@@ -78,7 +78,7 @@ export default function OnboardingPage() {
   return (
     <>
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(212,175,55,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
+        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(229,173,30,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
         <div className="glow w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(23,138,88,0.07),transparent_70%)] top-[55%] -left-[160px] absolute" />
       </div>
 
@@ -159,7 +159,7 @@ export default function OnboardingPage() {
             <div className="mt-5 flex flex-wrap gap-3">
               <a
                 href={waUrl(WA_MESSAGES.hero)}
-                className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-white font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
+                className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-[var(--color-on-wa)] font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
               >
                 حدّد موعد التركيب على واتساب
               </a>

@@ -16,12 +16,12 @@ export function organizationLd() {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": ORG_ID,
-    name: "Kairos Space POS",
-    alternateName: ["Kairos POS", "كايروس سبيس", "كايروس لنقاط البيع"],
+    name: "Kairos POS",
+    alternateName: ["Kairos", "Kairos Space POS", "كايروس", "كايروس سبيس", "كايروس لنقاط البيع"],
     url: SITE_URL,
-    logo: `${SITE_URL}/images/logo.png`,
+    logo: `${SITE_URL}/brand/kairos-logo-512.png`,
     description:
-      "Kairos Space POS is a Jordanian point-of-sale system for restaurants, cafés, supermarkets and shops — JoFotara e-invoicing, offline selling, inventory and multi-branch reporting. نظام نقاط بيع أردني للمطاعم والمقاهي والسوبرماركت والمحلات.",
+      "Kairos POS is a Jordanian point-of-sale system for restaurants, cafés, supermarkets and shops — JoFotara e-invoicing, offline selling, inventory and multi-branch reporting. نظام نقاط بيع أردني للمطاعم والمقاهي والسوبرماركت والمحلات.",
     areaServed: { "@type": "Country", name: "Jordan" },
     address: { "@type": "PostalAddress", addressCountry: "JO" },
     contactPoint: {

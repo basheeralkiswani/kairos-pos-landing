@@ -141,20 +141,20 @@ export const HARDWARE_UPGRADE_PRICE = 250; // ويندوز أو شاشة ثان�
 export const MONTHLY_FROM_YEAR2_PCT = 20; // الدفع الشهري متاح من السنة الثانية بهذه الزيادة
 
 export const WA_MESSAGES = {
-  hero: `مرحباً 👋 بدي أبدأ تجربة Kairos Space POS المجانية لمدة ${TRIAL_DAYS} يوم — بدون التزام.`,
-  cta: `مرحباً 👋 بدي أبدأ تجربة Kairos Space POS المجانية لمدة ${TRIAL_DAYS} يوم — بدون التزام.`,
-  float: `مرحباً 👋 بدي أبدأ تجربة Kairos Space POS المجانية لمدة ${TRIAL_DAYS} يوم — بدون التزام.`,
-  starter: "مرحباً 👋 بدي أشترك بنظام Kairos Space POS — الباقة الأساسية.",
-  business: "مرحباً 👋 بدي أشترك بنظام Kairos Space POS — باقة البزنس.",
-  enterprise: "مرحباً 👋 بدي أشترك بنظام Kairos Space POS — الباقة الشاملة.",
+  hero: `مرحباً 👋 بدي أبدأ تجربة Kairos POS المجانية لمدة ${TRIAL_DAYS} يوم — بدون التزام.`,
+  cta: `مرحباً 👋 بدي أبدأ تجربة Kairos POS المجانية لمدة ${TRIAL_DAYS} يوم — بدون التزام.`,
+  float: `مرحباً 👋 بدي أبدأ تجربة Kairos POS المجانية لمدة ${TRIAL_DAYS} يوم — بدون التزام.`,
+  starter: "مرحباً 👋 بدي أشترك بنظام Kairos POS — الباقة الأساسية.",
+  business: "مرحباً 👋 بدي أشترك بنظام Kairos POS — باقة البزنس.",
+  enterprise: "مرحباً 👋 بدي أشترك بنظام Kairos POS — الباقة الشاملة.",
   // مفاتيح قديمة: إعلانات منشورة قد تحمل ?src=monthly|annual|semiannual.
   // تبقى لتردّ رسالة معقولة بدل التراجع لرسالة التجربة — بلا ذكر أسعار قديمة.
-  monthly: "مرحباً 👋 بدي أشترك بنظام Kairos Space POS — بدي أعرف الباقات.",
-  annual: "مرحباً 👋 بدي أشترك بنظام Kairos Space POS — اشتراك سنوي.",
-  semiannual: "مرحباً 👋 بدي أستفسر عن اشتراك Kairos Space POS والباقات المتاحة.",
+  monthly: "مرحباً 👋 بدي أشترك بنظام Kairos POS — بدي أعرف الباقات.",
+  annual: "مرحباً 👋 بدي أشترك بنظام Kairos POS — اشتراك سنوي.",
+  semiannual: "مرحباً 👋 بدي أستفسر عن اشتراك Kairos POS والباقات المتاحة.",
   download: "مرحباً 👋 حمّلت النظام وبدي مساعدة بالتثبيت أو التفعيل.",
   online: "مرحباً 👋 بدي أفعّل كاشير كايروس الأونلاين (بلا قاعدة محلّية) لمحلّي.",
-  support: "مرحباً 👋 بحتاج مساعدة فنية بنظام Kairos Space POS.",
+  support: "مرحباً 👋 بحتاج مساعدة فنية بنظام Kairos POS.",
 } as const;
 
 // ── التحميل المباشر ──────────────────────────────────────────────────────────
@@ -242,9 +242,9 @@ export const BUSINESS_TYPES = [
 ] as const;
 
 export const GALLERY_SHOTS = [
-  { key: "cashier", title: "شاشة الكاشير", desc: "إضافة المنتجات للطلب بنقرة، تطبيق الخصومات، وإتمام الدفع نقداً أو بطاقة أو محفظة بسرعة.", src: "/images/shots/cashier.png", alt: "شاشة الكاشير في Kairos Space POS" },
-  { key: "overview", title: "لوحة التحكم", desc: "إيرادات ومصاريف وصافي ربح وعدد الطلبات، مع منحنى مبيعات وقائمة المنتجات الأكثر طلباً — تتحدّث تلقائياً.", src: "/images/shots/overview.png", alt: "لوحة التحكم في Kairos Space POS" },
-  { key: "orders", title: "سجل الطلبات", desc: "تصفّح وأعد طباعة أي طلب سابق، وفلتر حسب التاريخ أو الكاشير أو قناة البيع، وصدّر إلى Excel.", src: "/images/shots/orders.png", alt: "سجل الطلبات في Kairos Space POS" },
+  { key: "cashier", title: "شاشة الكاشير", desc: "إضافة المنتجات للطلب بنقرة، تطبيق الخصومات، وإتمام الدفع نقداً أو بطاقة أو محفظة بسرعة.", src: "/images/shots/cashier.png", alt: "شاشة الكاشير في Kairos POS" },
+  { key: "overview", title: "لوحة التحكم", desc: "إيرادات ومصاريف وصافي ربح وعدد الطلبات، مع منحنى مبيعات وقائمة المنتجات الأكثر طلباً — تتحدّث تلقائياً.", src: "/images/shots/overview.png", alt: "لوحة التحكم في Kairos POS" },
+  { key: "orders", title: "سجل الطلبات", desc: "تصفّح وأعد طباعة أي طلب سابق، وفلتر حسب التاريخ أو الكاشير أو قناة البيع، وصدّر إلى Excel.", src: "/images/shots/orders.png", alt: "سجل الطلبات في Kairos POS" },
   { key: "purchases", title: "المشتريات والمخزون", desc: "سجّل فواتير الموردين ومدخلات المخزون بدقة، وتتبّع إجمالي المشتريات وعدد الفواتير في أي فترة.", src: "/images/shots/purchases.png", alt: "المشتريات وإدارة المخزون" },
   { key: "suppliers", title: "حسابات الموردين", desc: "تابع الذمم الدائنة لكل مورّد، سجّل الدفعات لتسويتها، واعرف إجمالي المستحق عليك بضغطة.", src: "/images/shots/suppliers.png", alt: "حسابات الموردين والذمم الدائنة" },
   { key: "waiter", title: "أجهزة الويتر", desc: "خلّي الويترية يدخلوا طلبات الطاولات من تابلت عبر شبكة الواي فاي — تصل للمطبخ فوراً.", src: "/images/shots/waiter.png", alt: "تطبيق الويتر على التابلت" },

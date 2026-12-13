@@ -11,9 +11,9 @@ export function GET() {
     (p) => `- ${p.title} (${p.key}): ${p.price} JOD per year, renewal ${p.renewal} JOD per year. ${p.tagline}`,
   ).join("\n");
 
-  const body = `# Kairos Space POS
+  const body = `# Kairos POS
 
-> Kairos Space POS (كايروس سبيس) is a Jordanian point-of-sale system for restaurants, cafés, supermarkets and shops. It is integrated with JoFotara (Jordan's national e-invoicing system), keeps selling when the internet is down, and includes inventory, recipes, purchases and multi-branch reporting. It is software, not the café or co-working space that shares a similar name.
+> Kairos POS (كايروس) is a Jordanian point-of-sale system for restaurants, cafés, supermarkets and shops. It is integrated with JoFotara (Jordan's national e-invoicing system), keeps selling when the internet is down, and includes inventory, recipes, purchases and multi-branch reporting. It is software, not the café or co-working space that shares a similar name.
 
 - Country served: Jordan. Prices are in Jordanian dinars (JOD), billed yearly.
 - Free trial: ${TRIAL_DAYS} days, no commitment.

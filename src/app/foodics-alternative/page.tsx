@@ -7,9 +7,9 @@ import RevealObserver from "@/components/RevealObserver";
 import { PRICE_FROM_YEAR, PRICE_FROM_MONTH, TRIAL_DAYS, waUrl } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "بديل فودكس (Foodics) في الأردن — نظام نقاط بيع محلي بسعر أقل | Kairos Space",
+  title: "بديل فودكس (Foodics) في الأردن — نظام نقاط بيع محلي بسعر أقل | Kairos POS",
   description:
-    "تبحث عن بديل فودكس (Foodics) في الأردن؟ كايروس سبيس نظام نقاط بيع أردني بأسعار بالدينار، يعمل بدون إنترنت، مربوط مع جوفوترة، بدعم عربي مباشر — بتكلفة أقل بكثير.",
+    "تبحث عن بديل فودكس (Foodics) في الأردن؟ كايروس نظام نقاط بيع أردني بأسعار بالدينار، يعمل بدون إنترنت، مربوط مع جوفوترة، بدعم عربي مباشر — بتكلفة أقل بكثير.",
   keywords: [
     "بديل فودكس",
     "بديل Foodics",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     url: "/foodics-alternative",
     title: "بديل فودكس (Foodics) في الأردن — نظام نقاط بيع محلي بسعر أقل",
     description:
-      "كايروس سبيس بديل أردني لفودكس: أسعار بالدينار، يعمل بدون إنترنت، مربوط مع جوفوترة، ودعم عربي مباشر.",
+      "كايروس بديل أردني لفودكس: أسعار بالدينار، يعمل بدون إنترنت، مربوط مع جوفوترة، ودعم عربي مباشر.",
   },
 };
 
@@ -44,12 +44,12 @@ const COMPARE = [
 
 const FAQ = [
   {
-    q: "هل كايروس سبيس بديل فعلي لفودكس؟",
-    a: "نعم. يغطي كايروس سبيس المهام الأساسية نفسها — كاشير، فواتير، مخزون، قنوات بيع، وتقارير — لكنه مبنيّ للسوق الأردني ومربوط مع جوفوترة، بسعر أقل بكثير ودعم عربي مباشر.",
+    q: "هل كايروس بديل فعلي لفودكس؟",
+    a: "نعم. يغطي كايروس المهام الأساسية نفسها — كاشير، فواتير، مخزون، قنوات بيع، وتقارير — لكنه مبنيّ للسوق الأردني ومربوط مع جوفوترة، بسعر أقل بكثير ودعم عربي مباشر.",
   },
   {
     q: "كم أوفّر مقارنة بالأنظمة العالمية؟",
-    a: `بحسب حالتك، تكون تكلفة كايروس سبيس أقل بنحو 60–75٪ من الأنظمة العالمية، مع أسعار بالدينار الأردني بلا رسوم تفعيل واشتراك سنوي يبدأ من ${PRICE_FROM_YEAR} ديناراً في السنة.`,
+    a: `بحسب حالتك، تكون تكلفة كايروس أقل بنحو 60–75٪ من الأنظمة العالمية، مع أسعار بالدينار الأردني بلا رسوم تفعيل واشتراك سنوي يبدأ من ${PRICE_FROM_YEAR} ديناراً في السنة.`,
   },
   {
     q: "هل أستطيع نقل بياناتي من فودكس أو نظام آخر؟",
@@ -62,7 +62,7 @@ const FAQ = [
 ];
 
 const CTA_MSG =
-  "مرحباً 👋 بفكّر أنتقل من فودكس (أو نظام آخر) إلى كايروس سبيس — بدي أعرف التفاصيل.";
+  "مرحباً 👋 بفكّر أنتقل من فودكس (أو نظام آخر) إلى كايروس — بدي أعرف التفاصيل.";
 
 export default function FoodicsAlternativePage() {
   const faqLd = {
@@ -83,7 +83,7 @@ export default function FoodicsAlternativePage() {
       />
 
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(212,175,55,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
+        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(229,173,30,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
         <div className="glow w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(23,138,88,0.07),transparent_70%)] top-[55%] -left-[160px] absolute" />
       </div>
 
@@ -99,7 +99,7 @@ export default function FoodicsAlternativePage() {
           </h1>
           <p className="text-muted text-[17px] mt-5 leading-[1.85] max-w-[720px] mx-auto">
             إن كنت تبحث عن <b className="text-text">بديل فودكس</b> يناسب محلاً في الأردن،
-            فكايروس سبيس نظام نقاط بيع محليّ يعطيك المزايا نفسها بأسعار بالدينار، يعمل
+            فكايروس نظام نقاط بيع محليّ يعطيك المزايا نفسها بأسعار بالدينار، يعمل
             بدون إنترنت، مربوط مباشرة مع جوفوترة، وبدعم عربي مباشر — بتكلفة أقل بكثير.
           </p>
         </header>
@@ -112,19 +112,19 @@ export default function FoodicsAlternativePage() {
             بالدولار وعقود إقليمية. صاحب الكافيه أو المطعم أو السوبرماركت في الأردن
             يحتاج شيئاً أبسط وأقرب: سعراً بالدينار يفهمه، نظاماً يشتغل حتى لو انقطع
             النت، توافقاً جاهزاً مع جوفوترة، ودعماً عربياً يردّ عليه بسرعة. هذا
-            بالضبط ما بُني كايروس سبيس لأجله.
+            بالضبط ما بُني كايروس لأجله.
           </p>
         </section>
 
         {/* ── جدول المقارنة ─────────────────────────────────────────── */}
         <section className="mt-12 reveal">
-          <h2 className="text-[26px] font-extrabold">كايروس سبيس مقابل فودكس</h2>
+          <h2 className="text-[26px] font-extrabold">كايروس مقابل فودكس</h2>
           <div className="mt-6 overflow-x-auto">
             <div className="min-w-[560px] border border-secondary rounded-2xl overflow-hidden">
               <div className="grid grid-cols-[1.1fr_1.4fr_1.2fr] bg-surface-2/60">
                 <div className="px-5 py-4 font-extrabold text-[14px] text-text">ما يهمّك</div>
                 <div className="px-5 py-4 font-extrabold text-[14px] text-primary border-r border-secondary">
-                  كايروس سبيس
+                  كايروس
                 </div>
                 <div className="px-5 py-4 font-extrabold text-[14px] text-muted border-r border-secondary">
                   الأنظمة العالمية (مثل فودكس)
@@ -176,7 +176,7 @@ export default function FoodicsAlternativePage() {
         {/* ── CTA ───────────────────────────────────────────────────── */}
         <section className="mt-12 reveal">
           <div className="bg-gradient-to-l from-primary/10 to-transparent border border-primary/20 rounded-2xl p-8">
-            <h2 className="text-[22px] font-extrabold">جرّب كايروس سبيس قبل أن تقرر</h2>
+            <h2 className="text-[22px] font-extrabold">جرّب كايروس قبل أن تقرر</h2>
             <p className="text-muted text-[15px] mt-3 leading-[1.85]">
               ابدأ تجربة مجانية {TRIAL_DAYS} يوماً بلا التزام، أو راسلنا لنرتّب لك عرضاً
               تجريبياً على حالة محلك بالضبط.
@@ -184,7 +184,7 @@ export default function FoodicsAlternativePage() {
             <div className="mt-5 flex flex-wrap gap-3">
               <a
                 href={waUrl(CTA_MSG)}
-                className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-white font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
+                className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-[var(--color-on-wa)] font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
               >
                 تحدّث معنا على واتساب
               </a>
@@ -246,7 +246,7 @@ export default function FoodicsAlternativePage() {
               </li>
               <li>
                 <Link href="/#features" className="text-primary font-bold no-underline hover:underline">
-                  كل مزايا كايروس سبيس ←
+                  كل مزايا كايروس ←
                 </Link>
               </li>
             </ul>

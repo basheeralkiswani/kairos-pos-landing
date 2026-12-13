@@ -8,21 +8,31 @@
   --color-bg: #f7f2e7;
   --color-surface: #fffcf4;
   --color-surface-2: #efe7d3;
-  /* الذهبي النصّي: مُقاس لا مُقدَّر — 4.86:1 على العاجي و5.30:1 على السطح.
-     القيمة السابقة (#a8801a) كانت 3.26:1 وترسب في WCAG AA رغم ما ادّعاه
-     التعليق القديم. لا تفتّحه دون إعادة القياس. */
-  --color-primary: #856512;
-  --color-primary-soft: #c39a25;   /* للحدود والتوهج فقط — لا للنص */
-  --color-gold: #d4af37;           /* ذهب العلامة — للتعبئة والتدرجات */
+  /* ذهب كايروس 2026 (من ملف لوجو المصمم). ثلاث أدوار، لا تخلطها:
+     - gold #e5ad1e: تعبئة فقط (أزرار، شارات، رسوم، تدرجات). الكتابة فوقه غامقة دايماً (on-gold).
+       كنص على الفاتح يعطي 1.82:1 = راسب.
+     - primary #8a6810: الذهبي النصّي الصغير على الخلفيات الفاتحة. مُقاس:
+       4.62:1 على العاجي، 5.04:1 على السطح، 5.16:1 على الأبيض. لا تفتّحه دون إعادة القياس.
+     - primary-soft: للحدود والتوهج فقط — لا للنص. */
+  --color-primary: #8a6810;
+  --color-primary-soft: #cf9612;
+  --color-gold: #e5ad1e;
+  --color-on-gold: #16130c;        /* 9.12:1 على الذهبي */
   --color-secondary: #e5dbc3;      /* حدود */
   --color-text: #241f15;
   --color-muted: #6e6552;
   --color-green: #13744a;          /* 5.19:1 على العاجي */
-  --color-wa: #0f7a40;             /* أبيض عليه = 5.41:1 */
+  /* واتساب: الأخضر الرسمي للتعبئة والكتابة فوقه غامقة (9.35:1؛ الأبيض كان 1.98:1).
+     wa-ink للروابط النصية الخضرا على الفاتح (5.41:1 على الأبيض). */
+  --color-wa: #25d366;
+  --color-on-wa: #16130c;
+  --color-wa-ink: #0f7a40;
   --color-dark: #221b10;           /* لحظات داكنة (شريط الدعوة) */
   --color-dark-2: #322817;
-  --font-ar: 'Alexandria', sans-serif;
-  --font-en: 'Manrope', sans-serif;
+  /* الخطوط: Cairo للعناوين والأرقام الكبيرة، IBM Plex Sans Arabic للنص (عربي ولاتيني). */
+  --font-display: 'Cairo', sans-serif;
+  --font-ar: 'IBM Plex Sans Arabic', sans-serif;
+  --font-en: var(--font-ar);
 
   /* سلّم الخطوط — كان في الموقع 19 حجماً مختلفاً بينها أنصاف عشوائية
      (13.5 / 14.5 / 15.5). هذه هي الدرجات المسموحة فقط. */
@@ -39,7 +49,7 @@
 }
 
 ::selection {
-  background: rgba(212, 175, 55, 0.35);
+  background: rgba(229,173,30, 0.35);
   color: #241f15;
 }
 
@@ -83,7 +93,7 @@ a, button, summary, [role="button"], input, select, textarea {
 /* على الخلفيات الداكنة (الشريط الختامي) الذهبي الغامق لا يُرى — نستخدم
    الذهب الفاتح هناك. */
 .on-dark :focus-visible {
-  outline-color: #e3c14f;
+  outline-color: #f3bf37;
 }
 
 /* الحقول تحتفظ بحلقتها الخاصة (إطار + هالة) فلا نضاعف الحلقتين */
@@ -99,9 +109,13 @@ body::before {
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  background-image: radial-gradient(rgba(168, 128, 26, 0.05) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(138,104,16, 0.05) 1px, transparent 1px);
   background-size: 22px 22px;
   mask-image: linear-gradient(180deg, #000 0%, transparent 45%, transparent 70%, #000 100%);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
 }
 
 .num {
@@ -240,7 +254,7 @@ body::before {
 .ai-band::before {
   width: 460px;
   height: 460px;
-  background: radial-gradient(circle, rgba(212, 175, 55, 0.24), transparent 70%);
+  background: radial-gradient(circle, rgba(229,173,30, 0.24), transparent 70%);
   top: -200px;
   right: -140px;
 }
@@ -318,7 +332,7 @@ body::before {
   inset: 0;
   border-radius: 22px;
   padding: 2px;
-  background: linear-gradient(160deg, var(--color-gold), rgba(212, 175, 55, 0.25) 60%);
+  background: linear-gradient(160deg, var(--color-gold), rgba(229,173,30, 0.25) 60%);
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
@@ -332,7 +346,7 @@ body::before {
   inset: 0;
   border-radius: 20px;
   padding: 1.5px;
-  background: linear-gradient(140deg, rgba(168, 128, 26, 0.55), transparent 45%);
+  background: linear-gradient(140deg, rgba(138,104,16, 0.55), transparent 45%);
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
@@ -351,7 +365,7 @@ body::before {
   position: absolute;
   width: 420px;
   height: 420px;
-  background: radial-gradient(circle, rgba(212, 175, 55, 0.22), transparent 70%);
+  background: radial-gradient(circle, rgba(229,173,30, 0.22), transparent 70%);
   top: -210px;
   right: -110px;
   filter: blur(40px);
@@ -385,8 +399,8 @@ body::before {
   font-size: 16px;
   text-decoration: none;
   color: #221b10;
-  background: linear-gradient(160deg, #e3c14f, #c49b25);
-  box-shadow: 0 12px 28px -10px rgba(168, 128, 26, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  background: linear-gradient(160deg, #f3bf37, #cf9612);
+  box-shadow: 0 12px 28px -10px rgba(138,104,16, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.35);
   transition: transform 0.25s, box-shadow 0.25s, filter 0.25s;
   cursor: pointer;
 }
@@ -394,7 +408,7 @@ body::before {
 .btn-gold:hover {
   transform: translateY(-2px);
   filter: brightness(1.05);
-  box-shadow: 0 16px 34px -10px rgba(168, 128, 26, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  box-shadow: 0 16px 34px -10px rgba(138,104,16, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.35);
 }
 
 .btn-outline {
@@ -415,7 +429,7 @@ body::before {
 }
 
 .btn-outline:hover {
-  border-color: rgba(168, 128, 26, 0.5);
+  border-color: rgba(138,104,16, 0.5);
   background: #fff;
   transform: translateY(-2px);
 }
@@ -430,9 +444,9 @@ body::before {
   font-weight: 700;
   font-size: 16px;
   text-decoration: none;
-  color: #fff;
+  color: var(--color-on-wa);
   background: var(--color-wa);
-  box-shadow: 0 10px 26px -10px rgba(18, 140, 74, 0.55);
+  box-shadow: 0 10px 26px -10px rgba(37, 211, 102, 0.45);
   transition: transform 0.25s, filter 0.25s;
   cursor: pointer;
 }
@@ -614,14 +628,17 @@ body::before {
     --color-bg: #f7f2e7;
     --color-surface: #fffcf4;
     --color-surface-2: #efe7d3;
-    --color-primary: #856512;
-    --color-primary-soft: #c39a25;
-    --color-gold: #d4af37;
+    --color-primary: #8a6810;
+    --color-primary-soft: #cf9612;
+    --color-gold: #e5ad1e;
+    --color-on-gold: #16130c;
     --color-secondary: #e5dbc3;
     --color-text: #241f15;
     --color-muted: #6e6552;
     --color-green: #13744a;
-    --color-wa: #0f7a40;
+    --color-wa: #25d366;
+    --color-on-wa: #16130c;
+    --color-wa-ink: #0f7a40;
     --color-dark: #221b10;
     --color-dark-2: #322817;
     --text-2xs: 0.75rem;
@@ -634,8 +651,9 @@ body::before {
     --text-3xl: 2rem;
     --text-4xl: 2.5rem;
     --text-5xl: 3.25rem;
-    --font-ar: 'Alexandria', sans-serif;
-    --font-en: 'Manrope', sans-serif;
+    --font-display: 'Cairo', sans-serif;
+    --font-ar: 'IBM Plex Sans Arabic', sans-serif;
+    --font-en: var(--font-ar);
   }
 
   *, *::before, *::after { box-sizing: border-box; }
@@ -748,12 +766,12 @@ body::before {
     width: 52px;
     height: 52px;
     border-radius: 50%;
-    background: #1faa55;
+    background: var(--color-wa);
     align-items: center;
     justify-content: center;
-    box-shadow: 0 10px 30px -8px rgba(31, 170, 85, 0.5);
+    box-shadow: 0 10px 30px -8px rgba(37, 211, 102, 0.45);
   }
-  #waFloat svg { width: 26px; height: 26px; color: #fff; }
+  #waFloat svg { width: 26px; height: 26px; color: var(--color-on-wa); }
 
   footer {
     border-top: 1px solid var(--color-secondary);

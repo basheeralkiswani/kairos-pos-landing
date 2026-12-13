@@ -55,7 +55,7 @@ export default function CompareLayout(p: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
 
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(212,175,55,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
+        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(229,173,30,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
         <div className="glow w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(23,138,88,0.07),transparent_70%)] top-[55%] -left-[160px] absolute" />
       </div>
 
@@ -78,12 +78,12 @@ export default function CompareLayout(p: Props) {
 
         {/* ── جدول المقارنة ─────────────────────────────────────────── */}
         <section className="mt-12 reveal">
-          <h2 className="text-[26px] font-extrabold">كايروس سبيس مقابل {p.competitor}</h2>
+          <h2 className="text-[26px] font-extrabold">كايروس مقابل {p.competitor}</h2>
           <div className="mt-6 overflow-x-auto">
             <div className="min-w-[560px] border border-secondary rounded-2xl overflow-hidden">
               <div className="grid grid-cols-[1.1fr_1.4fr_1.2fr] bg-surface-2/60">
                 <div className="px-5 py-4 font-extrabold text-[14px] text-text">ما يهمّك</div>
-                <div className="px-5 py-4 font-extrabold text-[14px] text-primary border-r border-secondary">كايروس سبيس</div>
+                <div className="px-5 py-4 font-extrabold text-[14px] text-primary border-r border-secondary">كايروس</div>
                 <div className="px-5 py-4 font-extrabold text-[14px] text-muted border-r border-secondary">{p.otherColumn}</div>
               </div>
               {p.rows.map((row, i) => (
@@ -120,14 +120,14 @@ export default function CompareLayout(p: Props) {
         {/* ── CTA ───────────────────────────────────────────────────── */}
         <section className="mt-12 reveal">
           <div className="bg-gradient-to-l from-primary/10 to-transparent border border-primary/20 rounded-2xl p-8">
-            <h2 className="text-[22px] font-extrabold">جرّب كايروس سبيس قبل أن تقرر</h2>
+            <h2 className="text-[22px] font-extrabold">جرّب كايروس قبل أن تقرر</h2>
             <p className="text-muted text-[15px] mt-3 leading-[1.85]">
               ابدأ تجربة مجانية {TRIAL_DAYS} يوماً بلا التزام، أو راسلنا لنرتّب لك عرضاً تجريبياً على حالة محلك بالضبط.
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
               <a
                 href={waUrl(p.ctaMsg)}
-                className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-white font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
+                className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-[var(--color-on-wa)] font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
               >
                 تحدّث معنا على واتساب
               </a>

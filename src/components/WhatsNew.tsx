@@ -81,7 +81,7 @@ export default function WhatsNew() {
               key={u.title}
               className={`reveal ${["", "d1", "d2"][i % 3]} flex gap-4 bg-surface border border-secondary rounded-[18px] px-5 py-5`}
             >
-              <span className="w-11 h-11 shrink-0 rounded-[12px] bg-[rgba(168,128,26,0.1)] border border-[rgba(168,128,26,0.22)] text-primary flex items-center justify-center">
+              <span className="w-11 h-11 shrink-0 rounded-[12px] bg-[rgba(138,104,16,0.1)] border border-[rgba(138,104,16,0.22)] text-primary flex items-center justify-center">
                 {u.icon}
               </span>
               <div className="min-w-0">

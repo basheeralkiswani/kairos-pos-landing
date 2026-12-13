@@ -93,7 +93,7 @@ export default function SignupForm() {
 
   if (done) {
     return (
-      <div className="bg-surface border border-[rgba(168,128,26,0.28)] rounded-[24px] shadow-[0_30px_60px_-35px_rgba(60,45,12,0.45)] p-10 max-sm:p-6 text-center">
+      <div className="bg-surface border border-[rgba(138,104,16,0.28)] rounded-[24px] shadow-[0_30px_60px_-35px_rgba(60,45,12,0.45)] p-10 max-sm:p-6 text-center">
         <div className="w-[64px] h-[64px] mx-auto mb-4 rounded-full bg-[rgba(23,138,88,0.1)] border border-[rgba(23,138,88,0.35)] flex items-center justify-center"><svg viewBox="0 0 24 24" className="w-8 h-8 text-green" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
         <h2 className="text-[clamp(20px,3vw,28px)] font-black mb-3">استلمنا طلبك</h2>
         <p className="text-[15px] text-muted leading-[1.9] mb-6">
@@ -117,8 +117,8 @@ export default function SignupForm() {
   }
 
   return (
-    <div className="bg-surface border border-[rgba(168,128,26,0.28)] rounded-[24px] shadow-[0_30px_60px_-35px_rgba(60,45,12,0.45)] p-10 max-sm:p-6 relative overflow-hidden">
-      <div className="absolute w-[300px] h-[300px] bg-[radial-gradient(circle,rgba(212,175,55,0.12),transparent_70%)] top-[-150px] right-[-80px] blur-[30px]" />
+    <div className="bg-surface border border-[rgba(138,104,16,0.28)] rounded-[24px] shadow-[0_30px_60px_-35px_rgba(60,45,12,0.45)] p-10 max-sm:p-6 relative overflow-hidden">
+      <div className="absolute w-[300px] h-[300px] bg-[radial-gradient(circle,rgba(229,173,30,0.12),transparent_70%)] top-[-150px] right-[-80px] blur-[30px]" />
 
       <form onSubmit={submit} className="flex flex-col gap-4 relative">
         <div>

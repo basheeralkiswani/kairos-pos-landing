@@ -29,7 +29,7 @@ const BASIC = PLANS[0];
 const PORTAL = "portal.jofotara.gov.jo";
 
 export const metadata: Metadata = {
-  title: "جوفوترة: دليل نظام الفوترة الوطني في الأردن 2026 | Kairos Space",
+  title: "جوفوترة: دليل نظام الفوترة الوطني في الأردن 2026 | Kairos POS",
   description:
     "كل ما يُسأل عن جو فوترة (JoFotara): من الملزم ومن المستثنى، سقف 75 ألف دينار، التسجيل واستخراج Client ID و Secret Key، ربط الكاشير، الغرامات، وماذا يحدث عند انقطاع الإنترنت — بمصادر دائرة ضريبة الدخل والمبيعات.",
   keywords: [
@@ -304,8 +304,8 @@ export default function JofotaraPage() {
       { "@type": "Thing", name: "نظام الفوترة الوطني الإلكتروني في الأردن", alternateName: ["جوفوترة", "جو فوترة", "JoFotara"] },
       { "@type": "GovernmentOrganization", name: "دائرة ضريبة الدخل والمبيعات", url: "https://istd.gov.jo" },
     ],
-    author: { "@type": "Organization", "@id": ORG_ID, name: "Kairos Space POS", url: SITE_URL },
-    publisher: { "@type": "Organization", "@id": ORG_ID, name: "Kairos Space POS", url: SITE_URL },
+    author: { "@type": "Organization", "@id": ORG_ID, name: "Kairos POS", url: SITE_URL },
+    publisher: { "@type": "Organization", "@id": ORG_ID, name: "Kairos POS", url: SITE_URL },
     mainEntityOfPage: `${SITE_URL}/jofotara`,
     citation: SOURCES.map((s) => s.href),
     description:
@@ -338,7 +338,7 @@ export default function JofotaraPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
 
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(212,175,55,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
+        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(229,173,30,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
         <div className="glow w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(23,138,88,0.07),transparent_70%)] top-[55%] -left-[160px] absolute" />
       </div>
 
@@ -363,7 +363,7 @@ export default function JofotaraPage() {
             </Link>
             <a
               href={waUrl(CTA_MSG)}
-              className="hit-44 inline-flex items-center gap-2 text-[15px] font-bold text-wa no-underline hover:underline"
+              className="hit-44 inline-flex items-center gap-2 text-[15px] font-bold text-wa-ink no-underline hover:underline"
             >
               اسألنا عن الربط على واتساب
             </a>
@@ -609,7 +609,7 @@ export default function JofotaraPage() {
             <section id="kairos" className="scroll-mt-[110px] reveal">
               <h2 className={H2}>جوفوترة داخل كايروس: ماذا يحدث عند كل بيعة</h2>
               <p className={P}>
-                كايروس سبيس نظام نقاط بيع أردني، والربط مع نظام الفوترة الوطني جزء من
+                كايروس نظام نقاط بيع أردني، والربط مع نظام الفوترة الوطني جزء من
                 الكاشير نفسه — لا برنامج ثانٍ ولا اشتراك منفصل. تُدخل بيانات الربط مرة
                 واحدة من «إعدادات النشاط ← الفوترة الوطنية»، تضغط «اختبار الاتصال»، وبعدها:
               </p>
@@ -631,7 +631,7 @@ export default function JofotaraPage() {
                 </Link>
                 .
               </p>
-              <div className="bg-surface border border-[rgba(168,128,26,0.35)] rounded-2xl px-6 py-5 max-sm:px-5 mt-5">
+              <div className="bg-surface border border-[rgba(138,104,16,0.35)] rounded-2xl px-6 py-5 max-sm:px-5 mt-5">
                 <h3 className="font-bold text-[16px] text-text">وما لا يفعله اليوم</h3>
                 <ul className="mt-3 space-y-2 text-[14px] text-muted leading-[1.85] list-disc pr-5">
                   <li>
@@ -648,7 +648,7 @@ export default function JofotaraPage() {
               <div className="mt-6 flex flex-wrap gap-3">
                 <a
                   href={waUrl(CTA_MSG)}
-                  className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-white font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
+                  className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-[var(--color-on-wa)] font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
                 >
                   استفسر عن ربط جوفوترة عبر واتساب
                 </a>
@@ -821,9 +821,9 @@ export default function JofotaraPage() {
                 ))}
               </ul>
               <p className="text-[13px] text-muted mt-5 leading-[1.85]">
-                هذا الدليل معلومات عامة من فريق كايروس سبيس وليس استشارة قانونية أو ضريبية.
+                هذا الدليل معلومات عامة من فريق كايروس وليس استشارة قانونية أو ضريبية.
                 الأنظمة والسقوف تتغيّر والعقوبات تُطبَّق حسب كل حالة؛ المرجع دائماً دائرة ضريبة
-                الدخل والمبيعات أو محاسبك. كايروس سبيس منتج مستقل ولا صلة له بالدائرة.
+                الدخل والمبيعات أو محاسبك. كايروس منتج مستقل ولا صلة له بالدائرة.
               </p>
             </section>
 
@@ -837,7 +837,7 @@ export default function JofotaraPage() {
               <div className="mt-5 flex flex-wrap gap-3">
                 <a
                   href={waUrl(CTA_MSG)}
-                  className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-white font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
+                  className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-[var(--color-on-wa)] font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
                 >
                   تحدّث معنا على واتساب
                 </a>

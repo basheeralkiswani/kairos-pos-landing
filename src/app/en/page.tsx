@@ -24,7 +24,7 @@ import { WA_NUMBER, PRICE_FROM_YEAR, PRICE_FROM_MONTH, TRIAL_DAYS, CLIENT_COUNT 
 const SITE = "https://www.kairos-pos.com";
 
 export const metadata: Metadata = {
-  title: "POS System in Jordan — JoFotara-Ready | Kairos Space POS",
+  title: "POS System in Jordan — JoFotara-Ready | Kairos POS",
   description:
     "Cloud point-of-sale for restaurants, cafés and shops in Jordan. Integrated with JoFotara e-invoicing, keeps selling when the internet drops, multi-branch reporting, full Arabic interface.",
   keywords: [
@@ -42,15 +42,15 @@ export const metadata: Metadata = {
     locale: "en_US",
     alternateLocale: "ar_JO",
     url: `${SITE}/en`,
-    siteName: "Kairos Space POS",
-    title: "POS System in Jordan — JoFotara-Ready | Kairos Space POS",
+    siteName: "Kairos POS",
+    title: "POS System in Jordan — JoFotara-Ready | Kairos POS",
     description:
       "Cloud point-of-sale for restaurants, cafés and shops in Jordan. JoFotara e-invoicing, offline-tolerant selling, multi-branch reporting, Arabic-first interface.",
-    images: [{ url: "/images/shots/cashier.png", width: 1917, height: 867, alt: "Kairos Space POS cashier screen" }],
+    images: [{ url: "/images/shots/cashier.png", width: 1917, height: 867, alt: "Kairos POS cashier screen" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "POS System in Jordan — JoFotara-Ready | Kairos Space POS",
+    title: "POS System in Jordan — JoFotara-Ready | Kairos POS",
     description: "Cloud point-of-sale for restaurants, cafés and shops in Jordan. JoFotara-ready, works through internet outages.",
     images: ["/images/shots/cashier.png"],
   },
@@ -115,7 +115,7 @@ const CAPABILITIES = [
 
 export default function EnglishPage() {
   const wa = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(
-    "Hello 👋 I would like to know more about Kairos Space POS."
+    "Hello 👋 I would like to know more about Kairos POS."
   )}`;
 
   return (
@@ -130,7 +130,7 @@ export default function EnglishPage() {
             "@graph": [
               {
                 "@type": "SoftwareApplication",
-                name: "Kairos Space POS",
+                name: "Kairos POS",
                 applicationCategory: "BusinessApplication",
                 operatingSystem: "Windows, Android, Web",
                 inLanguage: ["ar", "en"],
@@ -172,7 +172,7 @@ export default function EnglishPage() {
             The POS that keeps selling when the internet stops.
           </h1>
           <p className="text-[17px] sm:text-[19px] text-muted leading-[1.85] mt-6 max-w-[60ch]">
-            Kairos Space POS runs restaurants, cafés and shops across Jordan — integrated with{" "}
+            Kairos POS runs restaurants, cafés and shops across Jordan — integrated with{" "}
             <strong className="text-text font-semibold">JoFotara</strong> e-invoicing, Arabic-first,
             and built so a dropped connection never becomes a closed till. Used by{" "}
             <span className="num">{CLIENT_COUNT}</span> businesses today.

@@ -15,7 +15,7 @@ const HeroPromo = dynamic(() => import("@/components/promo/HeroPromo"), {
   ssr: false,
   loading: () => (
     <div
-      className="w-full rounded-[clamp(16px,2vw,26px)] border border-[rgba(168,128,26,0.28)] bg-[#f5ead8]"
+      className="w-full rounded-[clamp(16px,2vw,26px)] border border-[rgba(138,104,16,0.28)] bg-[#f5ead8]"
       style={{ aspectRatio: "1920 / 1080" }}
     />
   ),
@@ -51,7 +51,7 @@ export default function Hero() {
           <h1 className="reveal d1 text-[clamp(36px,5.2vw,62px)] font-black leading-[1.25] tracking-[-0.5px] mb-[22px]">
             نظام ذكي يدير محلّك،
             <br />
-            <span className="bg-gradient-to-l from-[#8a6a14] via-[#c49b25] to-[#8a6a14] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-l from-[#8a6810] via-[#b08010] to-[#8a6810] bg-clip-text text-transparent">
               ويفهم أرقامك.
             </span>
           </h1>
@@ -62,7 +62,7 @@ export default function Hero() {
 
           {/* السعر فوق الطية — وضوح كامل قبل أي زر */}
           <div className="reveal d2 flex items-center gap-2.5 mb-5 text-[15px] flex-wrap">
-            <span className="inline-flex items-center gap-1.5 py-[6px] px-3.5 rounded-full bg-surface border border-[rgba(168,128,26,0.35)] font-bold text-primary shadow-[0_6px_16px_-10px_rgba(168,128,26,0.5)]">
+            <span className="inline-flex items-center gap-1.5 py-[6px] px-3.5 rounded-full bg-surface border border-[rgba(138,104,16,0.35)] font-bold text-primary shadow-[0_6px_16px_-10px_rgba(138,104,16,0.5)]">
               ابدأ من <span className="num">{PRICE_FROM_YEAR}</span> د.أ / السنة
             </span>
             <span className="text-muted">
@@ -89,7 +89,7 @@ export default function Hero() {
             </Link>
             <a
               id="heroWa"
-              className="hit-44 inline-flex items-center gap-2 text-[15px] font-bold text-wa no-underline hover:underline"
+              className="hit-44 inline-flex items-center gap-2 text-[15px] font-bold text-wa-ink no-underline hover:underline"
               href={goUrl("hero")}
               target="_blank"
               rel="noopener"
@@ -115,19 +115,19 @@ export default function Hero() {
 
           <div className="reveal d4 flex gap-[34px] flex-wrap">
             <div>
-              <div className="text-[30px] font-extrabold text-text font-[var(--font-en)]">
+              <div className="text-[30px] font-extrabold text-text font-[var(--font-display)]">
                 &lt;<span className="text-primary">3</span> ثوانٍ
               </div>
               <div className="text-[14px] text-muted mt-0.5">زمن إتمام عملية البيع</div>
             </div>
             <div>
-              <div className="text-[30px] font-extrabold text-text font-[var(--font-en)]">
+              <div className="text-[30px] font-extrabold text-text font-[var(--font-display)]">
                 <span className="text-primary">100٪</span>
               </div>
               <div className="text-[14px] text-muted mt-0.5">يعمل بدون إنترنت</div>
             </div>
             <div>
-              <div className="text-[30px] font-extrabold text-text font-[var(--font-en)]">
+              <div className="text-[30px] font-extrabold text-text font-[var(--font-display)]">
                 <span className="text-primary">24/7</span>
               </div>
               <div className="text-[14px] text-muted mt-0.5">تقارير لحظية</div>
@@ -142,8 +142,8 @@ export default function Hero() {
             style={{ transform: "rotateX(6deg) rotateY(-5deg)", transformStyle: "preserve-3d" }}
           >
             {/* Float tags */}
-            <div className="absolute top-[-20px] left-[-22px] z-4 bg-[rgba(255,252,244,0.94)] backdrop-blur-[10px] border border-[rgba(168,128,26,0.3)] rounded-[14px] py-[11px] px-[15px] flex items-center gap-2.5 shadow-[0_18px_40px_-16px_rgba(60,45,12,0.4)] animate-[floaty2_5s_ease-in-out_infinite] max-[560px]:hidden">
-              <div className="w-[34px] h-[34px] rounded-[10px] bg-[rgba(168,128,26,0.12)] flex items-center justify-center text-primary">
+            <div className="absolute top-[-20px] left-[-22px] z-4 bg-[rgba(255,252,244,0.94)] backdrop-blur-[10px] border border-[rgba(138,104,16,0.3)] rounded-[14px] py-[11px] px-[15px] flex items-center gap-2.5 shadow-[0_18px_40px_-16px_rgba(60,45,12,0.4)] animate-[floaty2_5s_ease-in-out_infinite] max-[560px]:hidden">
+              <div className="w-[34px] h-[34px] rounded-[10px] bg-[rgba(138,104,16,0.12)] flex items-center justify-center text-primary">
                 <CheckIcon className="w-[18px] h-[18px]" />
               </div>
               <div>
@@ -152,8 +152,8 @@ export default function Hero() {
               </div>
             </div>
 
-            <div className="absolute bottom-2 left-[-34px] z-4 bg-[rgba(255,252,244,0.94)] backdrop-blur-[10px] border border-[rgba(168,128,26,0.3)] rounded-[14px] py-[11px] px-[15px] flex items-center gap-2.5 shadow-[0_18px_40px_-16px_rgba(60,45,12,0.4)] animate-[floaty2_6s_ease-in-out_infinite_0.8s] max-[560px]:hidden">
-              <div className="w-[34px] h-[34px] rounded-[10px] bg-[rgba(168,128,26,0.12)] flex items-center justify-center text-primary">
+            <div className="absolute bottom-2 left-[-34px] z-4 bg-[rgba(255,252,244,0.94)] backdrop-blur-[10px] border border-[rgba(138,104,16,0.3)] rounded-[14px] py-[11px] px-[15px] flex items-center gap-2.5 shadow-[0_18px_40px_-16px_rgba(60,45,12,0.4)] animate-[floaty2_6s_ease-in-out_infinite_0.8s] max-[560px]:hidden">
+              <div className="w-[34px] h-[34px] rounded-[10px] bg-[rgba(138,104,16,0.12)] flex items-center justify-center text-primary">
                 <SparkleIcon className="w-[18px] h-[18px]" />
               </div>
               {/* كان «+18٪ مبيعات هذا الأسبوع» — رقم توضيحي يُقرأ كوعد. الآن سؤال يُطرح على المساعد. */}
@@ -169,7 +169,7 @@ export default function Hero() {
               <div className="laptop-screen">
                 <Image
                   src="/images/shots/cashier.png"
-                  alt="شاشة الكاشير في Kairos Space POS"
+                  alt="شاشة الكاشير في Kairos POS"
                   fill
                   className="object-cover object-top"
                   priority

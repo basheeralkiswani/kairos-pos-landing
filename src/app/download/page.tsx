@@ -26,7 +26,7 @@ import {
 } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "تحميل النظام | Kairos Space POS",
+  title: "تحميل النظام | Kairos POS",
   description:
     `حمّل كاشير كايروس لويندوز وأندرويد، وتطبيقات الويتر وكاشير التابلت — روابط مباشرة، وتجربة مجانية ${TRIAL_DAYS} يوماً على لوحة كايروس.`,
   alternates: { canonical: "/download" },
@@ -65,7 +65,7 @@ export default async function DownloadPage() {
   return (
     <>
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(212,175,55,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
+        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(229,173,30,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
         <div className="glow w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(96,165,250,0.08),transparent_70%)] top-[50%] -left-[160px] absolute" />
       </div>
 
@@ -77,7 +77,7 @@ export default async function DownloadPage() {
             الإصدار <span className="num">{version}</span>
           </span>
           <h1 className="text-[clamp(30px,5vw,46px)] font-extrabold leading-[1.25] mt-5">
-            حمّل <b className="text-primary">Kairos Space POS</b>
+            حمّل <b className="text-primary">Kairos POS</b>
           </h1>
           <p className="text-muted text-[17px] mt-4">
             التحميل مباشر. ثبّت الكاشير واربطه بحساب متجرك على لوحة كايروس، وابدأ تجربة
@@ -98,7 +98,7 @@ export default async function DownloadPage() {
             </p>
             <a
               href={DOWNLOAD_EXE}
-              className="mt-6 flex items-center justify-center bg-gradient-to-l from-[#e3c14f] to-[#c49b25] text-[#221b10] py-4 px-6 rounded-xl font-bold text-[16px] no-underline transition-all duration-250 shadow-[0_6px_20px_-6px_rgba(212,175,55,0.5)] hover:brightness-105 hover:-translate-y-0.5"
+              className="mt-6 flex items-center justify-center bg-gradient-to-l from-[#f3bf37] to-[#cf9612] text-[#221b10] py-4 px-6 rounded-xl font-bold text-[16px] no-underline transition-all duration-250 shadow-[0_6px_20px_-6px_rgba(229,173,30,0.5)] hover:brightness-105 hover:-translate-y-0.5"
             >
               تحميل لويندوز · <span className="num mx-1.5">85</span> ميجابايت
             </a>
@@ -432,7 +432,7 @@ export default async function DownloadPage() {
             <div className="flex items-center justify-center gap-4 flex-wrap mt-6">
               <a
                 href={waUrl(WA_MESSAGES.download)}
-                className="bg-gradient-to-l from-[#e3c14f] to-[#c49b25] text-[#221b10] py-3.5 px-7 rounded-xl font-bold text-[15px] no-underline transition-all duration-250 hover:brightness-105 hover:-translate-y-0.5"
+                className="bg-gradient-to-l from-[#f3bf37] to-[#cf9612] text-[#221b10] py-3.5 px-7 rounded-xl font-bold text-[15px] no-underline transition-all duration-250 hover:brightness-105 hover:-translate-y-0.5"
               >
                 تواصل عبر واتساب
               </a>

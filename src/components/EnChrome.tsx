@@ -4,7 +4,7 @@
 import Link from "next/link";
 import { APP_URL, WA_NUMBER } from "@/lib/constants";
 
-export function enWaUrl(msg = "Hello 👋 I would like to know more about Kairos Space POS."): string {
+export function enWaUrl(msg = "Hello 👋 I would like to know more about Kairos POS."): string {
   return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
 }
 
@@ -12,8 +12,9 @@ export function EnHeader({ arabicHref = "/" }: { arabicHref?: string }) {
   return (
     <header className="border-b border-secondary bg-surface/80 backdrop-blur-md sticky top-0 z-50">
       <div className="max-w-[1100px] mx-auto px-5 h-[72px] flex items-center justify-between gap-4">
-        <Link href="/en" className="text-[19px] font-extrabold text-text no-underline tracking-tight">
-          Kairos <span className="text-primary">Space</span>
+        <Link href="/en" className="no-underline shrink-0" aria-label="Kairos — home">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/brand/kairos-horizontal-color-light.svg" alt="Kairos" width={100} height={48} className="h-12 w-auto" />
         </Link>
         <nav className="flex items-center gap-1 sm:gap-4">
           <Link
@@ -47,7 +48,7 @@ export function EnFooter() {
   return (
     <footer className="border-t border-secondary py-10">
       <div className="max-w-[1100px] mx-auto px-5 flex flex-wrap items-center justify-between gap-4 text-[14px]">
-        <p className="text-muted">© Kairos Space — point of sale for Jordan.</p>
+        <p className="text-muted">© Kairos — point of sale for Jordan.</p>
         <nav className="flex flex-wrap items-center gap-5">
           <Link href="/" hrefLang="ar" className="text-muted hover:text-primary no-underline">
             الموقع بالعربية

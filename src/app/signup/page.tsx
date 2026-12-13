@@ -8,9 +8,9 @@ import SignupForm from "@/components/SignupForm";
 import { TRIAL_DAYS } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "ابدأ تجربتك المجانية | Kairos Space POS",
+  title: "ابدأ تجربتك المجانية | Kairos POS",
   description:
-    `سجّل نشاطك وابدأ تجربة مجانية ${TRIAL_DAYS} يوماً على نظام Kairos Space POS — بلا بطاقة ائتمان وبلا التزام. نراجع طلبك ونرسل بيانات الدخول بالبريد.`,
+    `سجّل نشاطك وابدأ تجربة مجانية ${TRIAL_DAYS} يوماً على نظام Kairos POS — بلا بطاقة ائتمان وبلا التزام. نراجع طلبك ونرسل بيانات الدخول بالبريد.`,
   alternates: { canonical: "/signup" },
 };
 
@@ -36,7 +36,7 @@ export default function SignupPage() {
   return (
     <>
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(212,175,55,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
+        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(229,173,30,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
         <div className="glow w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(52,211,153,0.07),transparent_70%)] top-[55%] -left-[160px] absolute" />
       </div>
 

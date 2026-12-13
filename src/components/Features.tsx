@@ -39,7 +39,7 @@ export default function Features() {
     <section className="section scroll-mt-[104px]" id="features">
       <div className="shell">
         <div className="section-head reveal">
-          <span className="eyebrow">لماذا Kairos Space</span>
+          <span className="eyebrow">لماذا Kairos</span>
           <h2>كل ما يحتاجه عملك في نظام واحد</h2>
           <p>من أول طلب على الكاشير حتى آخر تقرير أرباح — كل شيء مترابط ومكانه واحد.</p>
         </div>
@@ -49,15 +49,15 @@ export default function Features() {
             <div
               key={i}
               className={`feat-card card reveal ${f.delay} relative overflow-hidden transition-all duration-350 hover:-translate-y-[5px] hover:shadow-[0_26px_50px_-28px_rgba(60,45,12,0.4)] ${
-                f.badge ? "!border-[rgba(168,128,26,0.4)]" : ""
+                f.badge ? "!border-[rgba(138,104,16,0.4)]" : ""
               }`}
             >
               {f.badge && (
-                <span className="absolute top-5 left-5 bg-gradient-to-l from-[#e3c14f] to-[#c49b25] text-[#221b10] text-2xs font-extrabold py-1 px-2.5 rounded-full">
+                <span className="absolute top-5 left-5 bg-gradient-to-l from-[#f3bf37] to-[#cf9612] text-[#221b10] text-2xs font-extrabold py-1 px-2.5 rounded-full">
                   {f.badge}
                 </span>
               )}
-              <div className="w-[52px] h-[52px] rounded-[14px] bg-[rgba(168,128,26,0.1)] border border-[rgba(168,128,26,0.22)] flex items-center justify-center text-primary mb-6">
+              <div className="w-[52px] h-[52px] rounded-[14px] bg-[rgba(138,104,16,0.1)] border border-[rgba(138,104,16,0.22)] flex items-center justify-center text-primary mb-6">
                 {f.icon}
               </div>
               <h3 className="text-lg font-extrabold mb-2.5">{f.title}</h3>

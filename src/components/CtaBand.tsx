@@ -11,12 +11,12 @@ export default function CtaBand() {
   return (
     <section className="pt-6 pb-[clamp(72px,9vw,120px)] scroll-mt-[104px]" id="contact">
       <div className="shell">
-        <div className="on-dark cta-band-glow bg-gradient-to-br from-dark to-dark-2 border border-[rgba(212,175,55,0.35)] rounded-[28px] py-[clamp(52px,7vw,76px)] px-10 max-sm:px-6 text-center relative overflow-hidden reveal shadow-[0_40px_80px_-40px_rgba(34,27,16,0.7)]">
+        <div className="on-dark cta-band-glow bg-gradient-to-br from-dark to-dark-2 border border-[rgba(229,173,30,0.35)] rounded-[28px] py-[clamp(52px,7vw,76px)] px-10 max-sm:px-6 text-center relative overflow-hidden reveal shadow-[0_40px_80px_-40px_rgba(34,27,16,0.7)]">
           <h2 className="text-[clamp(28px,4.2vw,46px)] font-black tracking-[-0.5px] mb-4 relative text-[#f7f2e7]">
             جاهز تنقل عملك للمستوى التالي؟
           </h2>
           <p className="text-lg text-[#cfc4a8] mx-auto mb-9 max-w-[520px] relative">
-            ابدأ تجربتك المجانية لمدة <span className="num text-[#e3c14f] font-bold">{TRIAL_DAYS}</span> يوماً الآن — بدون التزام وبدون بطاقة ائتمان.
+            ابدأ تجربتك المجانية لمدة <span className="num text-[#f3bf37] font-bold">{TRIAL_DAYS}</span> يوماً الآن — بدون التزام وبدون بطاقة ائتمان.
           </p>
           {/* زر أساسي واحد. النص موحّد مع بقية الصفحة («ابدأ التجربة المجانية»)
               بدل خمس صياغات مختلفة لنفس الوجهة. */}
@@ -40,7 +40,7 @@ export default function CtaBand() {
                 تفضّل الهاتف؟{" "}
                 <a
                   href="tel:0788606428"
-                  className="hit-44 inline-block text-[#e3c14f] font-bold no-underline hover:underline num align-middle"
+                  className="hit-44 inline-block text-[#f3bf37] font-bold no-underline hover:underline num align-middle"
                 >
                   0788 606 428
                 </a>

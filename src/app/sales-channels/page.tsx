@@ -7,7 +7,7 @@ import RevealObserver from "@/components/RevealObserver";
 import { TRIAL_DAYS, waUrl } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "قنوات البيع: سعر مختلف لكل قناة (صالة، تيك أواي، توصيل) | Kairos Space",
+  title: "قنوات البيع: سعر مختلف لكل قناة (صالة، تيك أواي، توصيل) | Kairos POS",
   description:
     "أدِر قنوات البيع في مطعمك أو كافيهك من نظام واحد: تسعير مستقل لكل قناة، تمييز البيع النقدي عن ذمم منصات التوصيل مثل طلبات وكريم، وإعدادات طباعة لكل قناة.",
   keywords: [
@@ -81,7 +81,7 @@ export default function SalesChannelsPage() {
       />
 
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(212,175,55,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
+        <div className="glow w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(229,173,30,0.16),transparent_70%)] -top-[180px] -right-[120px] absolute" />
         <div className="glow w-[500px] h-[500px] bg-[radial-gradient(circle,rgba(23,138,88,0.07),transparent_70%)] top-[55%] -left-[160px] absolute" />
       </div>
 
@@ -90,14 +90,14 @@ export default function SalesChannelsPage() {
       <main className="max-w-[1240px] mx-auto px-7 relative z-1 pt-[130px]">
         <header className="text-center max-w-[760px] mx-auto reveal">
           <div className="text-primary text-[13px] font-bold tracking-wide">
-            ميزة في كايروس سبيس
+            ميزة في كايروس
           </div>
           <h1 className="text-[clamp(30px,5vw,48px)] font-extrabold leading-[1.22] mt-2">
             قنوات البيع: سعر مختلف <b className="text-primary">لكل قناة</b>
           </h1>
           <p className="text-muted text-[17px] mt-5 leading-[1.85]">
             الصالة والتيك أواي وطلبات التوصيل ليست بالسعر نفسه ولا بسير العمل نفسه.
-            ميزة <b className="text-text">قنوات البيع</b> في كايروس سبيس تدير كل قناة
+            ميزة <b className="text-text">قنوات البيع</b> في كايروس تدير كل قناة
             بأسعارها وطباعتها وتحصيلها الخاص — من نظام واحد وشاشة كاشير واحدة.
           </p>
         </header>
@@ -155,7 +155,7 @@ export default function SalesChannelsPage() {
               <h2 className="text-[26px] font-extrabold">قنوات فورية مقابل قنوات ذمم</h2>
               <p className="text-muted text-[16px] mt-3 leading-[1.95]">
                 بعض القنوات تُحصّل نقدها فوراً (الصالة والتيك أواي)، وبعضها يُسوّى
-                لاحقاً (منصات التوصيل التي تحوّل لك المبالغ كل فترة). في كايروس سبيس
+                لاحقاً (منصات التوصيل التي تحوّل لك المبالغ كل فترة). في كايروس
                 تحدّد لكل قناة نوعها:
               </p>
               <div className="mt-6 grid sm:grid-cols-2 gap-4">
@@ -226,7 +226,7 @@ export default function SalesChannelsPage() {
               <div className="mt-5 flex flex-wrap gap-3">
                 <a
                   href={waUrl(CTA_MSG)}
-                  className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-white font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
+                  className="inline-flex items-center gap-2 bg-[var(--color-wa)] text-[var(--color-on-wa)] font-bold text-[15px] rounded-xl px-6 py-3.5 no-underline hover:opacity-90 transition-opacity"
                 >
                   تحدّث معنا على واتساب
                 </a>
@@ -240,7 +240,7 @@ export default function SalesChannelsPage() {
               <ul className="mt-6 space-y-2 text-[15px] border-t border-primary/15 pt-5">
                 <li>
                   <Link href="/foodics-alternative" className="text-primary font-bold no-underline hover:underline">
-                    كايروس سبيس بديلاً لفودكس ←
+                    كايروس بديلاً لفودكس ←
                   </Link>
                 </li>
                 <li>

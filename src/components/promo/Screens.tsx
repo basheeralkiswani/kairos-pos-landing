@@ -1,4 +1,4 @@
-/* إعادة بناء أمينة لشاشات Kairos Space POS الحقيقية — القيم منقولة من
+/* إعادة بناء أمينة لشاشات Kairos POS الحقيقية — القيم منقولة من
    basheeralkiswani/kairos-space-pos@main:
      src/index.css (اللوحة الداكنة)، src/components/Header.tsx،
      src/components/Menu/{Menu,CategoryTabs,ProductCard}.tsx،
@@ -18,7 +18,7 @@ import { LUCIDE } from "./lucide-paths";
 export const C = {
   bg: "#0a0a0c",
   surface: "#18181b",
-  primary: "#d4af37",
+  primary: "#e5ad1e",
   secondary: "#27272a",
   text: "#f4f4f5",
   muted: "#a1a1aa",
@@ -114,25 +114,10 @@ function AppHeader({ tablesBadge = 4, pendingBadge = 2 }: { tablesBadge?: number
       }}
     >
       <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
-        <div
-          style={{
-            width: 32,
-            height: 32,
-            borderRadius: 6,
-            background: C.primary,
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            fontWeight: 700,
-            color: C.bg,
-            fontSize: 20,
-            boxShadow: "0 0 10px rgba(212,175,55,0.3)",
-          }}
-        >
-          K
-        </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/brand/kairos-symbol-color-dark.svg" alt="" width={36} height={32} style={{ display: "block" }} />
         <h1 style={{ fontSize: 20, fontWeight: 600, letterSpacing: "0.025em", margin: 0, color: C.text }}>
-          Kairos <span style={{ fontWeight: 300, color: C.muted }}>Space</span>
+          Kairos
         </h1>
       </div>
       <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
@@ -195,8 +180,8 @@ function AppHeader({ tablesBadge = 4, pendingBadge = 2 }: { tablesBadge?: number
               width: 32,
               height: 32,
               borderRadius: 999,
-              background: "rgba(212,175,55,0.1)",
-              border: "1px solid rgba(212,175,55,0.3)",
+              background: "rgba(229,173,30,0.1)",
+              border: "1px solid rgba(229,173,30,0.3)",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
@@ -251,7 +236,7 @@ function ProductTile({ p, added, big }: { p: Product; added?: boolean; big?: boo
         borderRadius: 12,
         overflow: "hidden",
         border: `1px solid ${added ? C.primary : C.secondary}`,
-        boxShadow: added ? "0 0 16px rgba(212,175,55,0.2)" : "0 1px 2px rgba(0,0,0,0.3)",
+        boxShadow: added ? "0 0 16px rgba(229,173,30,0.2)" : "0 1px 2px rgba(0,0,0,0.3)",
         display: "flex",
         flexDirection: "column",
         transform: added ? "scale(1.02)" : "none",
@@ -295,7 +280,7 @@ function ProductTile({ p, added, big }: { p: Product; added?: boolean; big?: boo
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
-              background: "rgba(212,175,55,0.15)",
+              background: "rgba(229,173,30,0.15)",
             }}
           >
             <div
@@ -386,7 +371,7 @@ function CartLine({ it }: { it: CartItemT }) {
             {it.name}
           </h4>
           {it.variant && (
-            <span style={{ fontSize: 11, color: "rgba(212,175,55,0.8)", fontWeight: 500 }}>{it.variant}</span>
+            <span style={{ fontSize: 11, color: "rgba(229,173,30,0.8)", fontWeight: 500 }}>{it.variant}</span>
           )}
         </div>
         <span
@@ -444,7 +429,7 @@ function CartLine({ it }: { it: CartItemT }) {
         <ul style={{ padding: "0 12px 6px", margin: 0, listStyle: "none" }}>
           {it.mods.map((m) => (
             <li key={m} style={{ fontSize: 11, color: C.muted, display: "flex", alignItems: "center", gap: 4 }}>
-              <span style={{ color: "rgba(212,175,55,0.6)" }}>•</span>
+              <span style={{ color: "rgba(229,173,30,0.6)" }}>•</span>
               <span>{m}</span>
             </li>
           ))}
@@ -672,7 +657,7 @@ function CashierScreenBase({
                       background: on ? C.primary : C.bg,
                       color: on ? C.bg : C.muted,
                       border: `1px solid ${on ? C.primary : C.secondary}`,
-                      boxShadow: on ? "0 0 12px rgba(212,175,55,0.35)" : "none",
+                      boxShadow: on ? "0 0 12px rgba(229,173,30,0.35)" : "none",
                     }}
                   >
                     <Icon name={ic} size={16} />
@@ -859,7 +844,7 @@ export function TableCard({ t, size = "lg", highlight = false }: { t: TableT; si
         justifyContent: "center",
         gap: 8,
         color: fg,
-        boxShadow: highlight ? "0 0 30px rgba(212,175,55,0.35)" : "none",
+        boxShadow: highlight ? "0 0 30px rgba(229,173,30,0.35)" : "none",
       }}
     >
       <Icon
@@ -1014,7 +999,7 @@ function WaiterScreenBase({ highlight = -1 }: { highlight?: number }) {
               padding: "12px 12px",
               borderRadius: 8,
               border: `1px solid ${C.primary}`,
-              background: "rgba(212,175,55,0.1)",
+              background: "rgba(229,173,30,0.1)",
               color: C.primary,
               fontSize: 14,
               fontWeight: 500,
@@ -1095,7 +1080,7 @@ function AdminSidebar() {
               fontWeight: 700,
               color: C.bg,
               fontSize: 20,
-              boxShadow: "0 0 15px rgba(212,175,55,0.4)",
+              boxShadow: "0 0 15px rgba(229,173,30,0.4)",
             }}
           >
             K
@@ -1114,9 +1099,9 @@ function AdminSidebar() {
                 gap: 12,
                 padding: "12px 16px",
                 borderRadius: 8,
-                background: "rgba(212,175,55,0.1)",
+                background: "rgba(229,173,30,0.1)",
                 color: C.primary,
-                border: "1px solid rgba(212,175,55,0.2)",
+                border: "1px solid rgba(229,173,30,0.2)",
               }}
             >
               <Icon name={ic} size={20} />
@@ -1308,7 +1293,7 @@ function DashboardScreenBase({ count = 1, chart = 1 }: { count?: number; chart?:
             insetInlineEnd: 0,
             width: 384,
             height: 384,
-            background: "rgba(212,175,55,0.05)",
+            background: "rgba(229,173,30,0.05)",
             borderRadius: 999,
             filter: "blur(100px)",
           }}
@@ -1486,8 +1471,8 @@ function LowStockScreenBase({ pulse = 0 }: { pulse?: number }) {
                 borderRadius: 8,
                 fontSize: 14,
                 fontWeight: 500,
-                border: "1px solid rgba(212,175,55,0.6)",
-                background: "rgba(212,175,55,0.1)",
+                border: "1px solid rgba(229,173,30,0.6)",
+                background: "rgba(229,173,30,0.1)",
                 color: C.primary,
               }}
             >

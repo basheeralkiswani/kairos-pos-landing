@@ -7,10 +7,7 @@ export default function Footer() {
       <div className="max-w-[1240px] mx-auto px-7 relative z-1">
         <div className="flex items-start justify-between gap-8 flex-wrap">
           <div className="flex items-center gap-3">
-            <Image src="/images/logo.png" alt="" width={40} height={40} className="h-10 w-auto" />
-            <span className="font-extrabold text-[17px]">
-              Kairos <b className="text-primary">Space</b> POS
-            </span>
+            <Image src="/brand/kairos-horizontal-color-light.svg" alt="Kairos" width={166} height={80} unoptimized className="h-20 w-auto" />
           </div>
 
           {/* كانت روابط سطر واحد بارتفاع 24px — تحت حدّ اللمس (44px) وملتصقة.
@@ -60,7 +57,7 @@ export default function Footer() {
           </nav>
         </div>
         <div className="w-full text-center text-muted text-[13px] mt-7 pt-6 border-t border-secondary">
-          © <span className="num">2026</span> Kairos Space POS · جميع الحقوق محفوظة · صُنع بشغف في الأردن
+          © <span className="num">2026</span> Kairos POS · جميع الحقوق محفوظة · صُنع بشغف في الأردن
         </div>
       </div>
     </footer>

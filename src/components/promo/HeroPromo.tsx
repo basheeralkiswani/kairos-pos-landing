@@ -119,7 +119,7 @@ export default function HeroPromo() {
     <>
       <div
         ref={frameRef}
-        className="relative w-full overflow-hidden rounded-[clamp(16px,2vw,26px)] border border-[rgba(168,128,26,0.28)] shadow-[0_36px_80px_-38px_rgba(60,45,12,0.55)]"
+        className="relative w-full overflow-hidden rounded-[clamp(16px,2vw,26px)] border border-[rgba(138,104,16,0.28)] shadow-[0_36px_80px_-38px_rgba(60,45,12,0.55)]"
         style={{ aspectRatio: `${STAGE_W} / ${STAGE_H}`, background: CREAM }}
       >
         {/* المسرح — بصريّ محض؛ محتواه مكرّر نصّياً في أقسام الصفحة، فنُخفيه عن

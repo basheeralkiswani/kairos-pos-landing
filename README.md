@@ -1,6 +1,6 @@
-# Kairos Space POS — Landing Page
+# Kairos POS — Landing Page
 
-صفحة هبوط احترافية لنظام نقاط البيع **Kairos Space POS** للمطاعم والمقاهي والمتاجر في الأردن.
+صفحة هبوط احترافية لنظام نقاط البيع **Kairos POS** للمطاعم والمقاهي والمتاجر في الأردن.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)
@@ -87,4 +87,4 @@ cp .env.example .env.local
 
 ## 📄 الترخيص
 
-© 2026 Kairos Space POS — جميع الحقوق محفوظة
+© 2026 Kairos POS — جميع الحقوق محفوظة
