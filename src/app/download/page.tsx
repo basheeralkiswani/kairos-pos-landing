@@ -9,6 +9,7 @@ import {
   DOWNLOAD_CASHIER_APK,
   DOWNLOAD_KDS_APK,
   DOWNLOAD_THIN_APK,
+  PLAY_STORE_THIN,
   DOWNLOAD_ONLINE_EXE,
   DOWNLOAD_ONLINE_APK,
   ONLINE_UPDATES_MANIFEST,
@@ -234,10 +235,27 @@ export default async function DownloadPage() {
               المنتجات والأسعار والتقارير — من اللوحة على المتصفّح.
             </p>
             <a
-              href={DOWNLOAD_THIN_APK}
-              className="mt-6 flex items-center justify-center bg-surface-2 border border-secondary text-text py-4 px-6 rounded-xl font-bold text-[16px] no-underline transition-all duration-250 hover:border-primary/50 hover:-translate-y-0.5"
+              href={PLAY_STORE_THIN}
+              target="_blank"
+              rel="noopener"
+              className="mt-6 flex items-center justify-center gap-3 bg-black border border-white/25 text-white py-3 px-6 rounded-xl no-underline transition-all duration-250 hover:border-white/50 hover:-translate-y-0.5"
             >
-              تحميل APK · <span className="num mx-1.5">28</span> ميجابايت
+              <svg viewBox="0 0 24 24" className="w-7 h-7 shrink-0" aria-hidden="true">
+                <path fill="#00C3FF" d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92z" />
+                <path fill="#00E676" d="M5.864 2.658L16.802 8.99l-2.303 2.303-8.635-8.635z" />
+                <path fill="#FFD400" d="M17.698 9.509l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491z" />
+                <path fill="#FF3A44" d="M14.499 12.707l2.302 2.302-10.937 6.333 8.635-8.635z" />
+              </svg>
+              <span className="flex flex-col items-start leading-tight">
+                <span className="text-[12px] text-white/80">حمّله من</span>
+                <span className="text-[19px] font-bold" dir="ltr">Google Play</span>
+              </span>
+            </a>
+            <a
+              href={DOWNLOAD_THIN_APK}
+              className="mt-3 block text-center text-muted text-[14px] font-medium no-underline hover:text-primary"
+            >
+              أو حمّل ملف APK مباشرةً · <span className="num">28</span> ميجابايت
             </a>
             <dl className="mt-6 pt-5 border-t border-white/6 text-[14px] space-y-2.5">
               <div className="flex justify-between gap-4">
@@ -263,11 +281,12 @@ export default async function DownloadPage() {
                 <dd className="font-medium"><span className="num">{THIN_APK_VERSION}</span></dd>
               </div>
             </dl>
-            {/* تثبيت يدوي: يقال صراحةً لأن المستخدم سيرى تحذير أندرويد للمصادر
-                غير المعروفة، ولأن التحديث لن يصله تلقائياً قبل النزول على Play. */}
+            {/* Play هو الطريق الأساسي منذ 2026-12-13. نسخة الـAPK موقّعة بمفتاح غير
+                مفتاح Play، فلا تتحدّث منه — يقال ذلك صراحةً لمن ثبّتها سابقاً. */}
             <p className="text-muted text-[13px] mt-5 leading-[1.7]">
-              تُثبَّت يدوياً خارج Google Play مؤقتاً، فسيطلب أندرويد السماح بالتثبيت من
-              هذا المصدر. التحديثات تصل بتحميل النسخة الأحدث من هنا.
+              من Google Play يتحدّث التطبيق تلقائياً. إن كانت عندك نسخة APK مثبّتة من
+              قبل: زامن المبيعات وأغلق الوردية، احذفها، ثم ثبّت من Google Play واربط
+              بحساب المتجر من جديد.
             </p>
           </Card>
 

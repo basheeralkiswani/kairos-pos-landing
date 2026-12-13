@@ -177,6 +177,11 @@ export const DOWNLOAD_KDS_APK = `${DOWNLOAD_BASE}/KairosKds.apk`;
 // تِلّ قائم بذاته، ومعرّفهما في أندرويد مختلف (com.kairos.cashier.thin) حتى لا
 // يستبدل أحدهما الآخر عند التثبيت.
 export const DOWNLOAD_THIN_APK = `${DOWNLOAD_BASE}/KairosCashierThin.apk`;
+// منذ 2026-12-13 الخفيف منشور علنياً على Google Play، وهو الطريق الأساسي: Play
+// يحدّثه تلقائياً. تنبيه: Play يوقّع بمفتاح Google لا بمفتاح الـAPK أعلاه، فنسخة
+// APK مثبّتة لا تتحدّث من Play — تُحذف (بعد المزامنة) ويُثبَّت من Play.
+export const PLAY_STORE_THIN =
+  "https://play.google.com/store/apps/details?id=com.kairos.cashier.thin";
 // ── الكاشير الأونلاين (2026-09-11) ────────────────────────────────────────────
 // منتج ثانٍ موازٍ للخفيف، لا بديل عنه. الفرق الذي يهمّ المشتري: الخفيف يملك نسخة
 // محلّية من البيانات فيبيع بلا إنترنت ثم يزامن، والأونلاين لا يملك نسخة أصلاً —
